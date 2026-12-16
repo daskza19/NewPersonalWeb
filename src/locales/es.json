@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "title": "Josep Sànchez Arbona · Portfolio",
+    "projectTitle": "{project} · Josep Sànchez Arbona",
+    "notFoundTitle": "Página no encontrada · Josep Sànchez Arbona"
+  },
+  "languages": {
+    "label": "Idioma",
+    "ca": { "short": "CA", "name": "Catalán" },
+    "es": { "short": "ES", "name": "Castellano" },
+    "en": { "short": "EN", "name": "Inglés" }
+  },
+  "nav": {
+    "label": "Secciones de la página",
+    "hero": "Inicio",
+    "about": "Sobre mí",
+    "timeline": "Cronología",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "titleTop": "Port",
+    "titleBottom": "Folio",
+    "portraitAlt": "Retrato de Josep Sànchez Arbona",
+    "name": "Josep Sànchez Arbona",
+    "rolesLabel": "Perfiles profesionales",
+    "roles": {
+      "qa": "QA Engineer",
+      "productEngineer": "Product Engineer",
+      "artist": "Digital Artist",
+      "productOwner": "Product Owner",
+      "liveops": "LiveOps Specialist"
+    }
+  },
+  "about": {
+    "statement": "Puente entre tecnología, diseño y arte.",
+    "toolsLabel": "Herramientas que utilizo",
+    "storyTitle": "Un poco de mí",
+    "story": {
+      "p1": "*¡Hola!* Lorem ipsum dolor sit amet, **consectetur adipiscing elit**. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Maecenas faucibus mollis interdum, sed posuere consectetur est at lobortis.",
+      "p2": "Donec ullamcorper nulla non metus **auctor fringilla**. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum, nullam quis risus eget urna mollis ornare vel eu leo.",
+      "p3": "Aenean lacinia bibendum nulla sed consectetur. Curabitur blandit tempus porttitor. Etiam porta sem malesuada magna mollis euismod, donec sed odio dui. Morbi leo risus, porta ac consectetur ac, vestibulum at eros."
+    },
+    "photoAlt": "Ilustración de Josep Sànchez Arbona"
+  },
+  "timeline": {
+    "eyebrow": "Cronología",
+    "counter": "{current} de {total}",
+    "items": {
+      "citm": {
+        "title": "Grado en Diseño y Desarrollo de Videojuegos",
+        "description": "Empiezo en el **CITM de Terrassa**, una carrera muy especializada en diseño y programación. En paralelo aprendo **arte digital** de forma autodidacta."
+      },
+      "innovamatQa": {
+        "title": "QA en Innovamat",
+        "description": "Entro en **Innovamat** como QA en prácticas, velando por la calidad del contenido interactivo de Primaria dentro de procesos **Agile**."
+      },
+      "mandalorian": {
+        "title": "The Mandalorian: Ashes of the Empire",
+        "description": "Responsable del **concept art de personajes y de la UI** en un roguelite hecho con motor propio por un equipo de **30 personas**."
+      },
+      "soulters": {
+        "title": "Concept book: Soulters",
+        "description": "Creo mi primer **concept book** para un videojuego ficticio y recibo feedback de profesionales del sector."
+      },
+      "productEngineer": {
+        "title": "Product Engineer",
+        "description": "Conecto **calidad, diseño y desarrollo** para construir funcionalidades con criterio de producto de principio a fin."
+      },
+      "productOwner": {
+        "title": "Product Owner y LiveOps",
+        "description": "Defino el roadmap, priorizo con datos y coordino **operaciones en vivo** para que el producto evolucione cada semana."
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Proyectos",
+    "more": "Saber más",
+    "next": "Siguiente proyecto",
+    "back": "Volver a proyectos",
+    "role": "Rol",
+    "team": "Equipo",
+    "year": "Año",
+    "logoAlt": "Logotipo de {project}",
+    "items": {
+      "soulters": {
+        "title": "Soulters",
+        "category": "Concept art · Worldbuilding",
+        "headline": "Almas y monstruos",
+        "columns": {
+          "one": "Soulters nace de la unión de las palabras «soul» y «monster». Es un mundo fantástico inspirado en las Terres de l'Ebre, donde predominan los paisajes naturales.",
+          "two": "Una nación que, gracias al poder ARBO, ha evolucionado fusionándose con las criaturas de su entorno, mientras varias leyendas atemorizan a la población.",
+          "three": "En 2022 creé el primer concept book con los personajes principales y los primeros Soulters. Ahora lo estoy ampliando con más personajes e historia."
+        },
+        "role": "Concept artist y worldbuilding",
+        "team": "Proyecto personal"
+      },
+      "mandalorian": {
+        "title": "The Mandalorian: Ashes of the Empire",
+        "category": "Videojuego · Motor propio",
+        "headline": "Roguelite a distancia",
+        "columns": {
+          "one": "Un roguelite de ritmo rápido con énfasis en el combate a distancia y el reposicionamiento constante. El jugador controla a Din Djarin, el Mandaloriano.",
+          "two": "Antes de una misión crucial, Mando comparte una bebida con sus aliados y recuerda la cruzada que emprendió contra Moff Gideon.",
+          "three": "Desarrollado en un motor propio durante tres meses y medio por un equipo de 30 personas. Fui el principal responsable del concept art de personajes y de la UI."
+        },
+        "role": "Concept art de personajes y UI",
+        "team": "30 personas"
+      },
+      "betweenWorlds": {
+        "title": "Between Worlds",
+        "category": "Videojuego · Demo",
+        "headline": "Saltar entre dimensiones",
+        "columns": {
+          "one": "Una demo en la que controlas a un protagonista capaz de viajar entre portales dimensionales que cambian la forma de aprovechar el terreno.",
+          "two": "Cada portal desbloquea mecánicas nuevas: trepar por lianas, atravesar anillos de fuego y mucho más. Hay intención de rehacerlo con Unity.",
+          "three": "Hecho por dos personas en tres meses. Fui el artista base del personaje, el programador principal en C++ y el encargado del tráiler."
+        },
+        "role": "Arte, programación C++ y tráiler",
+        "team": "2 personas"
+      },
+      "mythologyParade": {
+        "title": "Mythology Parade",
+        "category": "Videojuego · RTS",
+        "headline": "Impón tu fe",
+        "columns": {
+          "one": "Un RTS en el que el objetivo principal es imponer tu religión por encima del resto de civilizaciones.",
+          "two": "Hay que gestionar bien los recursos y elegir el camino: uno caótico, eliminando enemigos, o uno pacífico.",
+          "three": "Hecho por 8 personas en tres meses. Fui el director de arte: UI, sprites de personajes, optimización de imágenes y tráiler."
+        },
+        "role": "Dirección de arte y tráiler",
+        "team": "8 personas"
+      },
+      "theWitcher": {
+        "title": "The Witcher: mapa conceptual",
+        "category": "Escenario 3D",
+        "headline": "Un nuevo rincón del Continente",
+        "columns": {
+          "one": "Proyecto de Escenarios 3D con un objetivo claro: crear un escenario nuevo para un juego basado en el mundo de The Witcher.",
+          "two": "El tráiler muestra distintos momentos del recorrido del jugador por el mapa y cómo se descubre el espacio.",
+          "three": "También aparecen los miembros del equipo explicando el desarrollo y algunas decisiones de diseño y arte."
+        },
+        "role": "Diseño de escenario 3D",
+        "team": "Equipo universitario"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "¿Hablamos?",
+    "intro": "¿Tienes un proyecto, una idea o simplemente quieres saludar? Escríbeme y te responderé pronto.",
+    "fields": {
+      "name": "Nombre",
+      "namePlaceholder": "¿Cómo te llamas?",
+      "email": "Correo electrónico",
+      "emailPlaceholder": "nombre{'@'}dominio.com",
+      "message": "Mensaje",
+      "messagePlaceholder": "Cuéntame qué tienes en mente…",
+      "required": "obligatorio"
+    },
+    "errors": {
+      "nameRequired": "Escribe tu nombre.",
+      "emailRequired": "Escribe tu correo electrónico.",
+      "emailInvalid": "Este correo no parece válido.",
+      "messageRequired": "Escribe un mensaje."
+    },
+    "submit": "Enviar mensaje",
+    "sending": "Enviando…",
+    "success": "¡Mensaje enviado! Gracias por escribirme.",
+    "simulated": "Modo local: el mensaje se ha simulado y no se ha enviado ningún correo.",
+    "error": "No se ha podido enviar el mensaje. Vuelve a intentarlo en un rato."
+  },
+  "footer": {
+    "credits": "Web creada por Josep Sànchez Arbona. 2027."
+  },
+  "notFound": {
+    "title": "404",
+    "text": "Esta página no existe o se ha movido.",
+    "cta": "Volver al inicio"
+  }
+}

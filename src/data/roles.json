@@ -1,0 +1,7 @@
+[
+  { "key": "hero.roles.qa", "icon": "media/roles/qa.webp" },
+  { "key": "hero.roles.productEngineer", "icon": "media/roles/product-engineer.webp" },
+  { "key": "hero.roles.artist", "icon": "media/roles/digital-artist.webp" },
+  { "key": "hero.roles.productOwner", "icon": "media/roles/product-owner.webp" },
+  { "key": "hero.roles.liveops", "icon": "media/roles/liveops.webp" }
+]

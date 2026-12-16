@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "title": "Josep Sànchez Arbona · Portfolio",
+    "projectTitle": "{project} · Josep Sànchez Arbona",
+    "notFoundTitle": "Page not found · Josep Sànchez Arbona"
+  },
+  "languages": {
+    "label": "Language",
+    "ca": { "short": "CA", "name": "Catalan" },
+    "es": { "short": "ES", "name": "Spanish" },
+    "en": { "short": "EN", "name": "English" }
+  },
+  "nav": {
+    "label": "Page sections",
+    "hero": "Home",
+    "about": "About me",
+    "timeline": "Timeline",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "titleTop": "Port",
+    "titleBottom": "Folio",
+    "portraitAlt": "Portrait of Josep Sànchez Arbona",
+    "name": "Josep Sànchez Arbona",
+    "rolesLabel": "Professional profiles",
+    "roles": {
+      "qa": "QA Engineer",
+      "productEngineer": "Product Engineer",
+      "artist": "Digital Artist",
+      "productOwner": "Product Owner",
+      "liveops": "LiveOps Specialist"
+    }
+  },
+  "about": {
+    "statement": "A bridge between technology, design and art.",
+    "toolsLabel": "Tools I use",
+    "storyTitle": "A little about me",
+    "story": {
+      "p1": "*Hi!* Lorem ipsum dolor sit amet, **consectetur adipiscing elit**. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Maecenas faucibus mollis interdum, sed posuere consectetur est at lobortis.",
+      "p2": "Donec ullamcorper nulla non metus **auctor fringilla**. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum, nullam quis risus eget urna mollis ornare vel eu leo.",
+      "p3": "Aenean lacinia bibendum nulla sed consectetur. Curabitur blandit tempus porttitor. Etiam porta sem malesuada magna mollis euismod, donec sed odio dui. Morbi leo risus, porta ac consectetur ac, vestibulum at eros."
+    },
+    "photoAlt": "Illustration by Josep Sànchez Arbona"
+  },
+  "timeline": {
+    "eyebrow": "Timeline",
+    "counter": "{current} of {total}",
+    "items": {
+      "citm": {
+        "title": "Degree in Video Game Design and Development",
+        "description": "I start at **CITM in Terrassa**, a degree highly specialised in design and programming. Meanwhile, I teach myself **digital art**."
+      },
+      "innovamatQa": {
+        "title": "QA at Innovamat",
+        "description": "I join **Innovamat** as a QA intern, looking after the quality of the interactive Primary content within **Agile** processes."
+      },
+      "mandalorian": {
+        "title": "The Mandalorian: Ashes of the Empire",
+        "description": "Lead of **character concept art and UI** for a roguelite built on a custom engine by a team of **30 people**."
+      },
+      "soulters": {
+        "title": "Concept book: Soulters",
+        "description": "I create my first **concept book** for a fictional video game and get feedback from industry professionals."
+      },
+      "productEngineer": {
+        "title": "Product Engineer",
+        "description": "I connect **quality, design and development** to build features with product judgement from start to finish."
+      },
+      "productOwner": {
+        "title": "Product Owner and LiveOps",
+        "description": "I define the roadmap, prioritise with data and coordinate **live operations** so the product evolves every week."
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "more": "Learn more",
+    "next": "Next project",
+    "back": "Back to projects",
+    "role": "Role",
+    "team": "Team",
+    "year": "Year",
+    "logoAlt": "{project} logo",
+    "items": {
+      "soulters": {
+        "title": "Soulters",
+        "category": "Concept art · Worldbuilding",
+        "headline": "Souls and monsters",
+        "columns": {
+          "one": "Soulters blends the words “soul” and “monster”. It is a fantasy world inspired by Terres de l'Ebre, a region of southern Catalonia full of natural landscapes.",
+          "two": "A nation that, thanks to the ARBO power, has evolved by fusing with the surrounding creatures, while several legends frighten its people.",
+          "three": "In 2022 I made the first concept book with the main characters and the first Soulters. I am now expanding it with more characters and story."
+        },
+        "role": "Concept artist and worldbuilding",
+        "team": "Personal project"
+      },
+      "mandalorian": {
+        "title": "The Mandalorian: Ashes of the Empire",
+        "category": "Video game · Custom engine",
+        "headline": "Ranged roguelite",
+        "columns": {
+          "one": "A fast-paced roguelite focused on ranged combat and constant repositioning. The player controls Din Djarin, the Mandalorian.",
+          "two": "Before a crucial mission, Mando shares a drink with his allies and recalls the crusade he once led against Moff Gideon.",
+          "three": "Built on a custom engine over three and a half months by a team of 30 people. I was the main person in charge of character concept art and UI."
+        },
+        "role": "Character concept art and UI",
+        "team": "30 people"
+      },
+      "betweenWorlds": {
+        "title": "Between Worlds",
+        "category": "Video game · Demo",
+        "headline": "Jumping between dimensions",
+        "columns": {
+          "one": "A demo where you control a hero able to travel through dimensional portals that change how you use the terrain.",
+          "two": "Each portal unlocks new mechanics: climbing vines, jumping through rings of fire and more. There are plans to remake it in Unity.",
+          "three": "Made by two people in three months. I was the base character artist, the main C++ programmer and the person in charge of the trailer."
+        },
+        "role": "Art, C++ programming and trailer",
+        "team": "2 people"
+      },
+      "mythologyParade": {
+        "title": "Mythology Parade",
+        "category": "Video game · RTS",
+        "headline": "Impose your faith",
+        "columns": {
+          "one": "An RTS where the main goal is to impose your religion over every other civilisation.",
+          "two": "Manage your resources wisely and choose your path: a chaotic one, defeating enemies, or a peaceful one.",
+          "three": "Made by 8 people in three months. I was the art director: UI, character sprites, image optimisation and trailer."
+        },
+        "role": "Art direction and trailer",
+        "team": "8 people"
+      },
+      "theWitcher": {
+        "title": "The Witcher: concept map",
+        "category": "3D environment",
+        "headline": "A new corner of the Continent",
+        "columns": {
+          "one": "A 3D Environments project with a clear goal: create a brand new setting for a game based on the world of The Witcher.",
+          "two": "The trailer shows different moments of the player's journey through the map and how the space unfolds.",
+          "three": "Team members also appear, explaining the development and some of the design and art decisions."
+        },
+        "role": "3D environment design",
+        "team": "University team"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk?",
+    "intro": "Got a project, an idea or just want to say hi? Write to me and I will get back to you soon.",
+    "fields": {
+      "name": "Name",
+      "namePlaceholder": "What's your name?",
+      "email": "Email",
+      "emailPlaceholder": "name{'@'}domain.com",
+      "message": "Message",
+      "messagePlaceholder": "Tell me what you have in mind…",
+      "required": "required"
+    },
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "emailRequired": "Please enter your email.",
+      "emailInvalid": "This email doesn't look valid.",
+      "messageRequired": "Please write a message."
+    },
+    "submit": "Send message",
+    "sending": "Sending…",
+    "success": "Message sent! Thanks for reaching out.",
+    "simulated": "Local mode: the message was simulated and no email was sent.",
+    "error": "The message could not be sent. Please try again in a while."
+  },
+  "footer": {
+    "credits": "Website created by Josep Sànchez Arbona. 2027."
+  },
+  "notFound": {
+    "title": "404",
+    "text": "This page doesn't exist or has moved.",
+    "cta": "Back to home"
+  }
+}

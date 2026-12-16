@@ -1,0 +1,8 @@
+name = "portfolio-contact"
+main = "index.ts"
+compatibility_date = "2025-06-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://daskza19.github.io,http://localhost:5173,http://localhost:4173"
+CONTACT_TO = "josep.arbona@gmail.com"
+CONTACT_FROM = "Portfolio <onboarding@resend.dev>"

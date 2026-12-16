@@ -1,0 +1,57 @@
+[
+  {
+    "year": 2019,
+    "experiences": [
+      {
+        "title": "timeline.items.citm.title",
+        "description": "timeline.items.citm.description",
+        "photo": "media/timeline/2019-citm.webp"
+      }
+    ]
+  },
+  {
+    "year": 2021,
+    "experiences": [
+      {
+        "title": "timeline.items.innovamatQa.title",
+        "description": "timeline.items.innovamatQa.description",
+        "photo": "media/timeline/2021-innovamat.webp"
+      },
+      {
+        "title": "timeline.items.mandalorian.title",
+        "description": "timeline.items.mandalorian.description",
+        "photo": "media/timeline/2021-mandalorian.webp"
+      }
+    ]
+  },
+  {
+    "year": 2022,
+    "experiences": [
+      {
+        "title": "timeline.items.soulters.title",
+        "description": "timeline.items.soulters.description",
+        "photo": "media/timeline/2022-soulters.webp"
+      }
+    ]
+  },
+  {
+    "year": 2024,
+    "experiences": [
+      {
+        "title": "timeline.items.productEngineer.title",
+        "description": "timeline.items.productEngineer.description",
+        "photo": "media/timeline/2024-product.webp"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "experiences": [
+      {
+        "title": "timeline.items.productOwner.title",
+        "description": "timeline.items.productOwner.description",
+        "photo": "media/timeline/2025-liveops.webp"
+      }
+    ]
+  }
+]

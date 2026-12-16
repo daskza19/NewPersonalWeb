@@ -12,14 +12,16 @@ const { t } = useI18n()
   <section id="hero" class="hero">
     <div class="hero__stage">
       <HeroTitle class="hero__title" />
-      <img
-        :src="portrait"
-        :alt="t('hero.portraitAlt')"
-        class="hero__portrait"
-        width="510"
-        height="709"
-        fetchpriority="high"
-      />
+      <div class="hero__photo">
+        <img
+          :src="portrait"
+          :alt="t('hero.portraitAlt')"
+          class="hero__portrait"
+          width="828"
+          height="1060"
+          fetchpriority="high"
+        />
+      </div>
     </div>
     <div class="hero__meta">
       <h1 class="hero__name">{{ t('hero.name') }}</h1>
@@ -50,12 +52,30 @@ const { t } = useI18n()
   }
 }
 
-.hero__portrait {
+.hero__photo {
   position: relative;
-  width: clamp(6rem, 25vw, 12rem);
+  width: var(--hero-portrait-width);
+  padding: calc(var(--hero-portrait-width) * var(--hero-photo-border));
+  border-radius: var(--radius-xs);
+  background: var(--color-paper);
+  box-shadow:
+    0 1px 2px rgb(18 18 18 / 0.12),
+    var(--shadow-float);
+  transform: rotate(var(--hero-photo-tilt));
+  transition: transform var(--hero-photo-duration) var(--hero-photo-ease);
+  animation: portrait-in var(--duration-slower) var(--ease-out) backwards;
+
+  @include hover {
+    transform: scale(var(--hero-photo-hover-scale));
+  }
+}
+
+.hero__portrait {
+  display: block;
+  width: 100%;
   height: auto;
-  filter: drop-shadow(0 24px 40px rgb(18 18 18 / 0.28));
-  animation: portrait-in var(--duration-slower) var(--ease-out) both;
+  outline: 1px solid rgb(18 18 18 / 0.08);
+  outline-offset: -1px;
 }
 
 .hero__meta {
@@ -75,7 +95,7 @@ const { t } = useI18n()
   from {
     opacity: 0;
     filter: blur(var(--blur-lg));
-    transform: scale(0.92);
+    transform: rotate(calc(var(--hero-photo-tilt) * -1)) scale(0.9);
   }
 }
 </style>

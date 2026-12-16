@@ -35,9 +35,9 @@ withDefaults(
 .swap-enter-active,
 .swap-leave-active {
   transition:
-    transform var(--duration-slow) var(--ease-out),
-    opacity var(--duration-slow) var(--ease-out),
-    filter var(--duration-slow) var(--ease-out);
+    transform var(--duration-slow) var(--swap-ease, var(--ease-out)),
+    opacity var(--duration-slow) var(--swap-ease, var(--ease-out)),
+    filter var(--duration-slow) var(--swap-ease, var(--ease-out));
 }
 
 .swap-enter-from,

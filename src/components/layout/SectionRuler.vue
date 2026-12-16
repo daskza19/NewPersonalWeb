@@ -89,6 +89,7 @@ const go = (id: string) => {
 
 <style scoped lang="scss">
 .ruler {
+  display: none;
   position: fixed;
   top: 50%;
   right: var(--space-gutter);
@@ -101,6 +102,10 @@ const go = (id: string) => {
   transition:
     opacity var(--duration-slow) var(--ease-out),
     transform var(--duration-slow) var(--ease-out);
+
+  @include from(md) {
+    display: block;
+  }
 
   &.is-visible {
     opacity: 1;

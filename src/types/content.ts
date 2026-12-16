@@ -33,6 +33,7 @@ export interface Project {
 export interface HeroRole {
   key: string
   icon: string
+  color: string
 }
 
 export interface HomeSection {

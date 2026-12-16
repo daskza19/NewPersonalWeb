@@ -9,6 +9,10 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+
+  @media (hover: hover) and (pointer: fine) {
+    cursor: var(--cursor);
+  }
 }
 
 body {
@@ -59,6 +63,11 @@ input,
 textarea {
   font: inherit;
   color: inherit;
+}
+
+input,
+textarea {
+  cursor: text;
 }
 
 button {

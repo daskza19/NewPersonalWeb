@@ -107,7 +107,7 @@ const controlAttrs = computed(() => ({
   &:focus {
     border-color: var(--color-ink);
     background: var(--color-glass-strong);
-    box-shadow: 0 0 0 4px rgb(18 18 18 / 0.06);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-ink) 6%, transparent);
   }
 
   .has-error & {

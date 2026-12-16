@@ -12,6 +12,7 @@ const { t } = useI18n()
 
 const index = ref(0)
 const role = computed(() => roles[index.value] ?? roles[0]!)
+const iconStyle = computed(() => ({ '--role-icon': `url("${asset(role.value.icon)}")` }))
 
 useInterval(() => {
   index.value = (index.value + 1) % roles.length
@@ -20,17 +21,17 @@ useInterval(() => {
 
 <template>
   <p class="roles" :aria-label="t('hero.rolesLabel')">
-    <span class="chip">
+    <span class="chip" :style="{ '--role-color': role.color }">
       <span class="chip__sizer" aria-hidden="true">
         <span v-for="item in roles" :key="item.key" class="chip__content">
           <span class="chip__icon" />
-          {{ t(item.key) }}
+          <span class="chip__label">{{ t(item.key) }}</span>
         </span>
       </span>
-      <VerticalSwap :swap-key="index" direction="down" tag="span" class="chip__swap">
+      <VerticalSwap :swap-key="index" direction="down" tag="span">
         <span class="chip__content">
-          <img :src="asset(role.icon)" alt="" class="chip__icon" draggable="false" />
-          {{ t(role.key) }}
+          <span class="chip__icon" :style="iconStyle" />
+          <span class="chip__label">{{ t(role.key) }}</span>
         </span>
       </VerticalSwap>
     </span>
@@ -39,16 +40,35 @@ useInterval(() => {
 
 <style scoped lang="scss">
 .chip {
+  --role-ink: var(--color-ink);
+  --swap-ease: var(--ease-bounce);
+
   display: inline-grid;
-  padding: var(--space-2) var(--space-5) var(--space-2) var(--space-2);
+  padding: 0.35em 1em 0.35em 0.35em;
   border: 1px solid var(--color-glass-border);
   border-radius: var(--radius-pill);
   box-shadow: var(--shadow-soft);
-  font-size: var(--font-size-xl);
+  font-size: var(--font-size-role);
   font-weight: var(--font-weight-medium);
   letter-spacing: var(--letter-spacing-snug);
-  color: var(--color-ink);
-  @include glass(var(--color-glass-strong));
+  color: var(--role-ink);
+  transition:
+    background-color var(--duration-slow) var(--ease-out),
+    color var(--duration-slow) var(--ease-out);
+  @include glass(
+    color-mix(
+      in srgb,
+      var(--role-color, var(--color-surface)) var(--role-chip-opacity),
+      transparent
+    )
+  );
+
+  @supports (color: oklch(from red l c h)) {
+    --role-ink: oklch(
+      from var(--role-color, var(--color-ink)) var(--role-ink-lightness)
+        calc(c * var(--role-ink-chroma)) h
+    );
+  }
 
   > * {
     grid-area: 1 / 1;
@@ -64,22 +84,33 @@ useInterval(() => {
   }
 }
 
-.chip__swap {
-  justify-items: start;
-}
-
 .chip__content {
-  display: inline-flex;
+  display: grid;
+  grid-template-columns: auto 1fr;
   align-items: center;
-  gap: var(--space-3);
+  gap: 0.55em;
   white-space: nowrap;
 }
 
+.chip__label {
+  line-height: 1;
+  text-align: center;
+  text-box: trim-both cap alphabetic;
+}
+
 .chip__icon {
-  width: 1.6em;
-  height: 1.6em;
-  flex-shrink: 0;
-  border-radius: var(--radius-round);
-  object-fit: cover;
+  position: relative;
+  width: 1.7em;
+  height: 1.7em;
+  background-color: currentColor;
+  mask: var(--role-icon) center / contain no-repeat;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: var(--role-color);
+    mask: var(--role-icon) center / contain no-repeat luminance;
+  }
 }
 </style>

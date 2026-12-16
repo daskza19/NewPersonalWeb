@@ -59,7 +59,9 @@ En los textos de "Sobre mí" y en las descripciones de la cronología puedes usa
 
 ### Cargos del hero
 
-`src/data/roles.json` define el carrusel del chip: cada entrada tiene `key` (texto en i18n) e `icon` (ruta `.webp` dentro de `public/`, se muestra redondo al inicio del chip).
+`src/data/roles.json` define el carrusel del chip: cada entrada tiene `key` (texto en i18n), `icon` (ruta `.webp` dentro de `public/`: un círculo oscuro con el símbolo en blanco sobre fondo transparente; se tiñe solo, el círculo con el tono oscuro del cargo y el símbolo con el color del chip) y `color` (fondo del chip para ese cargo, en hex; el cambio entre colores es animado).
+
+En `tokens.scss`: `--font-size-hero` (tamaño de «PortFolio»), `--hero-portrait-width` (ancho de la foto con su marco, relativo al título), `--hero-photo-border` (grosor del marco blanco, como fracción del ancho), `--hero-photo-tilt` / `--hero-photo-hover-scale` (giro en reposo y escala al pasar el ratón), `--hero-photo-ease` / `--hero-photo-duration` (curva y duración de esa animación), `--color-paper` (color del marco), `--hero-orb-size` / `--hero-orb-blur` / `--hero-orb-duration` (radio de los dos círculos que desenfocan «PortFolio», uno por cada lado; desenfoque máximo en su centro; segundos por vuelta del círculo izquierdo, el derecho tarda un 30% más), `--font-size-role` (texto del chip), `--role-chip-opacity` (opacidad del color del chip) y `--role-ink-lightness` / `--role-ink-chroma` (luminosidad y saturación del tono oscuro que se calcula a partir de `color` para el texto y el icono). En móvil `--font-size-hero` tiene su propio valor; el de tablet/escritorio está en el bloque `@include from(md)`.
 
 ### Cronología
 
@@ -89,6 +91,10 @@ En los textos de "Sobre mí" y en las descripciones de la cronología puedes usa
 ### Diseño
 
 Todos los tamaños de letra, espaciados, radios, colores, blur, sombras, tiempos y el tamaño del píxel del fondo están en `src/styles/tokens.scss`. Los breakpoints y mixins (`from(md)`, `glass`, `eyebrow`…) están en `src/styles/_mixins.scss`, que se inyecta en todos los componentes.
+
+Las curvas de animación son `--ease-out` y `--ease-in-out` (sin rebote). La única animación con rebote es el cambio de cargo del chip del hero, con `--ease-bounce` (el 4º valor del `cubic-bezier` controla cuánto se pasa: `1` = sin rebote, `1.25` ≈ 9%).
+
+El cursor en ordenador (ratón) se define con `--cursor` (por defecto `crosshair`); enlaces y botones mantienen la mano y los campos de texto el cursor de texto. La barra de secciones de la derecha solo aparece a partir de tablet (`md`).
 
 Fondo pixelado (también en `tokens.scss`, se aplica al recargar):
 

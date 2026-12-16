@@ -3,12 +3,15 @@
 :root {
   --color-bg: #eeeeec;
   --color-surface: #f7f7f5;
+  --color-paper: #fcfcfa;
+
+  --cursor: crosshair;
   --color-bg-veil: rgb(238 238 236 / 0.78);
-  --color-ink: #121212;
-  --color-ink-soft: #3a3a38;
+  --color-ink: #2b2b29;
+  --color-ink-soft: color-mix(in srgb, var(--color-ink) 85%, var(--color-bg));
   --color-muted: #8b8b87;
   --color-faint: #c9c9c4;
-  --color-line: rgb(18 18 18 / 0.1);
+  --color-line: color-mix(in srgb, var(--color-ink) 10%, transparent);
   --color-glass: rgb(255 255 255 / 0.45);
   --color-glass-strong: rgb(255 255 255 / 0.72);
   --color-glass-border: rgb(255 255 255 / 0.7);
@@ -25,6 +28,19 @@
   --pixel-noise-density: 14%;
   --pixel-drift-amount: 0.4%;
   --pixel-drift-fade: 2000ms;
+
+  --hero-portrait-width: var(--font-size-hero);
+  --hero-photo-border: 0.02;
+  --hero-photo-tilt: 3deg;
+  --hero-photo-hover-scale: 1.02;
+  --hero-photo-ease: var(--ease-in-out);
+  --hero-photo-duration: var(--duration-base);
+  --hero-orb-size: 0.75em;
+  --hero-orb-blur: 0.075em;
+  --hero-orb-duration: 30s;
+  --role-chip-opacity: 85%;
+  --role-ink-lightness: 40%;
+  --role-ink-chroma: 2.5;
 
   --font-family: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-family-emphasis: 'Instrument Serif', ui-serif, Georgia, serif;
@@ -46,7 +62,8 @@
   --font-size-3xl: clamp(2.25rem, 1.4rem + 4.4vw, 5rem);
   --font-size-4xl: clamp(4.5rem, 2rem + 14vw, 13rem);
   --font-size-display: clamp(6.5rem, 1rem + 27vw, 20rem);
-  --font-size-hero: min(37vw, 30svh);
+  --font-size-hero: min(34vw, 25svh);
+  --font-size-role: clamp(0.9375rem, 0.85rem + 0.3vw, 1.125rem);
   --font-size-statement: clamp(2.5rem, 1rem + 5.5vw, 7rem);
 
   --line-height-none: 0.9;
@@ -90,12 +107,13 @@
   --shadow-soft: 0 18px 50px -24px rgb(18 18 18 / 0.35);
   --shadow-float: 0 30px 80px -30px rgb(18 18 18 / 0.45);
 
-  --duration-fast: 160ms;
-  --duration-base: 320ms;
-  --duration-slow: 700ms;
-  --duration-slower: 1100ms;
+  --duration-fast: 100ms;
+  --duration-base: 300ms;
+  --duration-slow: 600ms;
+  --duration-slower: 1000ms;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-bounce: cubic-bezier(0.25, 1, 0.4, 1.25);
 
   --z-background: 0;
   --z-content: 1;
@@ -110,6 +128,7 @@
   --ruler-tick: 1.75rem;
 
   @include from(md) {
+    --font-size-hero: min(30vw, 24svh, 18rem);
     --header-height: 4.5rem;
     --ruler-step: 3.5rem;
     --ruler-tick: 2.25rem;

@@ -1,7 +1,15 @@
 [
-  { "key": "hero.roles.qa", "icon": "media/roles/qa.webp" },
-  { "key": "hero.roles.productEngineer", "icon": "media/roles/product-engineer.webp" },
-  { "key": "hero.roles.artist", "icon": "media/roles/digital-artist.webp" },
-  { "key": "hero.roles.productOwner", "icon": "media/roles/product-owner.webp" },
-  { "key": "hero.roles.liveops", "icon": "media/roles/liveops.webp" }
+  { "key": "hero.roles.qa", "icon": "media/roles/qa.webp", "color": "#cdebd8" },
+  {
+    "key": "hero.roles.productEngineer",
+    "icon": "media/roles/product-engineer.webp",
+    "color": "#cfe1f7"
+  },
+  { "key": "hero.roles.artist", "icon": "media/roles/digital-artist.webp", "color": "#f4d4e6" },
+  {
+    "key": "hero.roles.productOwner",
+    "icon": "media/roles/product-owner.webp",
+    "color": "#fbdcc4"
+  },
+  { "key": "hero.roles.liveops", "icon": "media/roles/liveops.webp", "color": "#e2d9f7" }
 ]

@@ -6,9 +6,9 @@
   },
   "languages": {
     "label": "Idioma",
-    "ca": { "short": "CA", "name": "Català" },
-    "es": { "short": "ES", "name": "Castellà" },
-    "en": { "short": "EN", "name": "Anglès" }
+    "ca": { "name": "Català" },
+    "es": { "name": "Castellà" },
+    "en": { "name": "Anglès" }
   },
   "nav": {
     "label": "Seccions de la pàgina",
@@ -76,6 +76,9 @@
   "projects": {
     "eyebrow": "Projectes",
     "more": "Saber més",
+    "watchVideo": "Veure vídeo",
+    "closeVideo": "Tancar el vídeo",
+    "videoTitle": "Vídeo de {project}",
     "next": "Següent projecte",
     "back": "Tornar als projectes",
     "role": "Rol",
@@ -87,11 +90,7 @@
         "title": "Soulters",
         "category": "Concept art · Worldbuilding",
         "headline": "Ànimes i monstres",
-        "columns": {
-          "one": "Soulters neix de la unió de les paraules «soul» i «monster». És un món fantàstic inspirat en les Terres de l'Ebre, on predominen els paisatges naturals.",
-          "two": "Una nació que, gràcies al poder ARBO, ha evolucionat fusionant-se amb les criatures del seu entorn, mentre diverses llegendes atemoreixen la població.",
-          "three": "El 2022 vaig crear el primer concept book amb els personatges principals i els primers Soulters. Ara l'estic ampliant amb més personatges i història."
-        },
+        "text": "**Soulters** neix de la unió de les paraules «soul» i «monster». És un **món fantàstic inspirat en les Terres de l'Ebre**, on predominen els paisatges naturals.\n\nUna nació que, gràcies al **poder ARBO**, ha evolucionat fusionant-se amb les criatures del seu entorn, mentre diverses llegendes atemoreixen la població.\n\nEl 2022 vaig crear el **primer concept book** amb els personatges principals i els primers Soulters. Ara l'estic ampliant amb **més personatges i història**.",
         "role": "Concept artist i worldbuilding",
         "team": "Projecte personal"
       },
@@ -99,11 +98,7 @@
         "title": "The Mandalorian: Ashes of the Empire",
         "category": "Videojoc · Motor propi",
         "headline": "Roguelite a distància",
-        "columns": {
-          "one": "Un roguelite de ritme ràpid amb èmfasi en el combat a distància i el reposicionament constant. El jugador controla en Din Djarin, el Mandalorian.",
-          "two": "Abans d'una missió crucial, en Mando comparteix una beguda amb els seus aliats i recorda la croada que va emprendre contra Moff Gideon.",
-          "three": "Desenvolupat en un motor propi durant tres mesos i mig per un equip de 30 persones. Vaig ser el principal responsable del concept art de personatges i de la UI."
-        },
+        "text": "Un **roguelite de ritme ràpid** amb èmfasi en el combat a distància i el reposicionament constant. El jugador controla en **Din Djarin, el Mandalorian**.\n\n**Abans d'una missió crucial**, en Mando comparteix una beguda amb els seus aliats i recorda la croada que va emprendre contra Moff Gideon.\n\nDesenvolupat en un motor propi durant tres mesos i mig per un **equip de 30 persones**. Vaig ser el principal responsable del **concept art de personatges i de la UI**.",
         "role": "Concept art de personatges i UI",
         "team": "30 persones"
       },
@@ -111,11 +106,7 @@
         "title": "Between Worlds",
         "category": "Videojoc · Demo",
         "headline": "Saltar entre dimensions",
-        "columns": {
-          "one": "Una demo en què controles un protagonista capaç de viatjar entre portals dimensionals que canvien la manera d'aprofitar el terreny.",
-          "two": "Cada portal desbloqueja mecàniques noves: enfilar-se per lianes, travessar anells de foc i molt més. Hi ha la intenció de refer-lo amb Unity.",
-          "three": "Fet per dues persones en tres mesos. Vaig ser l'artista base del personatge, el programador principal en C++ i l'encarregat del tràiler."
-        },
+        "text": "Una **demo** en què controles un protagonista capaç de **viatjar entre portals dimensionals** que canvien la manera d'aprofitar el terreny que t'envolta.\n\nCada portal **desbloqueja mecàniques noves**: enfilar-se per lianes, travessar anells de foc i molt més. Hi ha la intenció de **refer-lo amb Unity**.\n\nFet per **dues persones en tres mesos**. Vaig ser l'artista base del personatge, el **programador principal en C++** i l'encarregat del tràiler.",
         "role": "Art, programació C++ i tràiler",
         "team": "2 persones"
       },
@@ -123,11 +114,7 @@
         "title": "Mythology Parade",
         "category": "Videojoc · RTS",
         "headline": "Imposa la teva fe",
-        "columns": {
-          "one": "Un RTS en què l'objectiu principal és imposar la teva religió per sobre de la resta de civilitzacions.",
-          "two": "Cal gestionar bé els recursos i escollir el camí: un de caòtic, eliminant enemics, o un de pacífic.",
-          "three": "Fet per 8 persones en tres mesos. Vaig ser el director d'art: UI, sprites de personatges, optimització d'imatges i tràiler."
-        },
+        "text": "Un **RTS**, un joc d'estratègia en temps real, en què l'objectiu principal és **imposar la teva religió** per sobre de la resta de civilitzacions.\n\nCal **gestionar bé els recursos** i escollir quin camí seguir per guanyar: un de **caòtic**, eliminant els enemics, o un de **pacífic**.\n\nFet per **8 persones en tres mesos**. Vaig ser el **director d'art**: interfície, sprites dels personatges, optimització de les imatges i el tràiler del joc.",
         "role": "Direcció d'art i tràiler",
         "team": "8 persones"
       },
@@ -135,18 +122,13 @@
         "title": "The Witcher: mapa conceptual",
         "category": "Escenari 3D",
         "headline": "Un nou racó del Continent",
-        "columns": {
-          "one": "Projecte d'Escenaris 3D amb un objectiu clar: crear un escenari nou per a un joc basat en el món de The Witcher.",
-          "two": "El tràiler mostra diferents moments del recorregut del jugador pel mapa i com es descobreix l'espai.",
-          "three": "També hi apareixen els membres de l'equip explicant el desenvolupament i algunes decisions de disseny i art."
-        },
+        "text": "Projecte d'**Escenaris 3D** fet amb un equip universitari i un objectiu clar: crear un **escenari nou per a un joc** basat en el món de The Witcher.\n\nEl **tràiler** mostra diferents moments del recorregut del jugador pel mapa i com es va **descobrint l'espai** a mesura que s'hi avança.\n\nTambé hi apareixen els **membres de l'equip** explicant el desenvolupament i algunes de les **decisions de disseny i art** que vam prendre.",
         "role": "Disseny d'escenari 3D",
         "team": "Equip universitari"
       }
     }
   },
   "contact": {
-    "eyebrow": "Contacte",
     "title": "Parlem?",
     "intro": "Tens un projecte, una idea o simplement vols saludar? Escriu-me i et respondré aviat.",
     "fields": {

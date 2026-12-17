@@ -4,6 +4,7 @@
   --color-bg: #eeeeec;
   --color-surface: #f7f7f5;
   --color-paper: #fcfcfa;
+  --color-track: color-mix(in srgb, var(--color-ink) 6%, var(--color-bg));
 
   --cursor: crosshair;
   --color-bg-veil: rgb(238 238 236 / 0.78);
@@ -124,6 +125,7 @@
   --header-height: 4rem;
   --content-max: 82rem;
   --text-max: 38rem;
+  --projects-info-inline: var(--space-gutter);
   --ruler-step: 2.75rem;
   --ruler-tick: 1.75rem;
 

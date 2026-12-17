@@ -1,197 +1,228 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, useTemplateRef, watch } from 'vue'
+import { computed, onMounted, ref, useTemplateRef } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-import ProjectSlide from '@/components/home/ProjectSlide.vue'
-import { useInterval } from '@/composables/useInterval'
+import ProjectInfo from '@/components/home/ProjectInfo.vue'
+import MediaVideo from '@/components/ui/MediaVideo.vue'
 import { useInView } from '@/composables/useInView'
-import { useScrollProgress } from '@/composables/useScrollProgress'
+import { useReducedMotion } from '@/composables/useMediaQuery'
+import { useScrollMagnet } from '@/composables/useScrollMagnet'
+import { useSwipe } from '@/composables/useSwipe'
 import { TIMINGS } from '@/config/sections'
 import { projects } from '@/data'
 import { asset } from '@/utils/asset'
 import { preloadImages } from '@/utils/preload'
 
-type Direction = 'next' | 'prev'
-
 const { t } = useI18n()
-const track = useTemplateRef<HTMLElement>('track')
-const stage = useTemplateRef<HTMLElement>('stage')
-const progress = useScrollProgress(track)
-const inView = useInView(stage, 0.6)
+const section = useTemplateRef<HTMLElement>('section')
+const viewport = useTemplateRef<HTMLElement>('viewport')
+const inView = useInView(section, 0.5)
+const reducedMotion = useReducedMotion()
+
+useScrollMagnet(section)
 
 const total = projects.length
 const active = ref(0)
-const direction = ref<Direction>('next')
 
-const scrollIndex = computed(() => Math.min(total - 1, Math.floor(progress.value * total)))
-const project = computed(() => projects[active.value] ?? projects[0]!)
-
-const show = (index: number, towards: Direction) => {
-  const next = (index + total) % total
-  if (next === active.value) return
-  direction.value = towards
-  active.value = next
-  autoplay.restart()
+const go = (step: number) => {
+  active.value = (active.value + step + total) % total
 }
 
-const autoplay = useInterval(() => show(active.value + 1, 'next'), TIMINGS.projectAutoplay, inView)
+const { offset, dragging } = useSwipe(viewport, { onSwipe: go })
 
-watch(scrollIndex, (next, previous) => show(next, next > previous ? 'next' : 'prev'))
-watch(inView, (visible) => {
-  if (!visible) show(scrollIndex.value, 'next')
-})
+const relativeOffset = (index: number) => {
+  const distance = (((index - active.value) % total) + total) % total
+  return distance > total / 2 ? distance - total : distance
+}
+
+const slides = computed(() =>
+  projects
+    .map((item, index) => ({ item, offset: relativeOffset(index) }))
+    .filter((slide) => Math.abs(slide.offset) <= 1),
+)
+
+const videoOpen = ref(false)
+const running = computed(() => inView.value && !dragging.value && !videoOpen.value)
 
 onMounted(() => preloadImages(projects.map((item) => asset(item.poster))))
 </script>
 
 <template>
-  <section id="projects" ref="track" class="projects" :style="{ '--steps': Math.max(total, 2) }">
-    <div ref="stage" class="projects__sticky">
-      <header class="projects__header">
-        <h2 class="projects__eyebrow">{{ t('projects.eyebrow') }}</h2>
-        <div class="projects__dots">
-          <button
-            v-for="(item, index) in projects"
-            :key="item.slug"
-            type="button"
-            class="projects__dot"
-            :class="{ 'is-active': index === active }"
-            :aria-current="index === active ? 'true' : undefined"
-            :aria-label="t(item.title)"
-            @click="show(index, index > active ? 'next' : 'prev')"
-          />
-        </div>
-      </header>
-      <div class="projects__timer" aria-hidden="true">
-        <span
-          :key="active"
-          class="projects__timer-bar"
-          :class="{ 'is-running': inView }"
-          :style="{ animationDuration: `${TIMINGS.projectAutoplay}ms` }"
+  <section id="projects" ref="section" class="projects" :aria-label="t('projects.eyebrow')">
+    <div
+      ref="viewport"
+      class="projects__viewport"
+      :class="{ 'is-dragging': dragging }"
+      :style="{ '--drag': `${offset}px` }"
+      tabindex="0"
+      role="group"
+      aria-roledescription="carousel"
+      :aria-label="t('projects.eyebrow')"
+      @keydown.left.prevent="go(-1)"
+      @keydown.right.prevent="go(1)"
+    >
+      <div
+        v-for="slide in slides"
+        :key="slide.item.slug"
+        class="projects__slide"
+        :style="{ '--offset': slide.offset }"
+        :aria-hidden="slide.offset !== 0"
+      >
+        <MediaVideo
+          :src="asset(slide.item.video)"
+          :poster="asset(slide.item.poster)"
+          :paused="slide.offset !== 0 || !inView || videoOpen"
         />
       </div>
-      <div class="projects__viewport">
-        <Transition :name="`slide-${direction}`">
-          <ProjectSlide :key="project.slug" :project="project" :index="active" :total="total" />
-        </Transition>
+      <div class="projects__dots">
+        <button
+          v-for="(item, index) in projects"
+          :key="item.slug"
+          type="button"
+          class="projects__dot"
+          :class="{ 'is-active': index === active }"
+          :aria-current="index === active ? 'true' : undefined"
+          :aria-label="t(item.title)"
+          @click="active = index"
+        >
+          <span class="projects__pip">
+            <span
+              v-if="index === active && !reducedMotion"
+              :key="active"
+              class="projects__fill"
+              :class="{ 'is-running': running }"
+              :style="{ animationDuration: `${TIMINGS.projectAutoplay}ms` }"
+              @animationend="go(1)"
+            />
+          </span>
+        </button>
       </div>
     </div>
+    <ProjectInfo
+      v-model:video-open="videoOpen"
+      class="projects__info"
+      :projects="projects"
+      :index="active"
+    />
   </section>
 </template>
 
 <style scoped lang="scss">
 .projects {
-  height: calc(var(--steps) * 100svh);
-}
-
-.projects__sticky {
-  position: sticky;
-  top: 0;
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
-  height: 100svh;
-  max-width: var(--content-max);
-  margin: 0 auto;
-  padding: calc(var(--header-height) + var(--space-3)) var(--space-gutter) var(--space-5);
+  min-height: 100svh;
+  padding: calc(var(--header-height) + var(--space-1)) 0 var(--space-6);
 }
 
-.projects__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+.projects__info {
+  width: 100%;
+  padding: var(--space-6) var(--projects-info-inline) 0;
 }
 
-.projects__eyebrow {
-  @include eyebrow;
+.projects__viewport {
+  position: relative;
+  flex: 1;
+  min-height: 42svh;
+  overflow: hidden;
+  background: var(--color-faint);
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+
+  &.is-dragging {
+    cursor: grabbing;
+  }
+
+  &:focus-visible {
+    outline-offset: -4px;
+  }
+}
+
+.projects__slide {
+  position: absolute;
+  inset: 0;
+  transform: translateX(calc(var(--offset) * 100% + var(--drag)));
+  transition: transform var(--duration-slower) var(--ease-out);
+  animation: slide-in var(--duration-base) var(--ease-out);
+
+  .is-dragging & {
+    transition: none;
+  }
 }
 
 .projects__dots {
+  position: absolute;
+  bottom: var(--space-5);
+  left: 50%;
   display: flex;
-  gap: var(--space-2);
+  align-items: center;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pill);
+  background: rgb(18 18 18 / 0.32);
+  backdrop-filter: blur(var(--blur-md));
+  -webkit-backdrop-filter: blur(var(--blur-md));
+  transform: translateX(-50%);
+  cursor: default;
 }
 
 .projects__dot {
+  display: grid;
+  place-items: center;
+  padding: var(--space-3) var(--space-1);
+}
+
+.projects__pip {
+  position: relative;
   width: 0.5rem;
   height: 0.5rem;
+  overflow: hidden;
   border-radius: var(--radius-pill);
-  background: var(--color-faint);
+  background: rgb(255 255 255 / 0.45);
   transition:
     width var(--duration-base) var(--ease-out),
     background-color var(--duration-base) var(--ease-out);
 
-  &.is-active {
-    width: 1.5rem;
-    background: var(--color-ink);
+  .projects__dot:hover & {
+    background: rgb(255 255 255 / 0.75);
+  }
+
+  .is-active & {
+    width: 2rem;
+    background: rgb(255 255 255 / 0.35);
+
+    @media (prefers-reduced-motion: reduce) {
+      background: #fff;
+    }
   }
 }
 
-.projects__timer {
-  height: 2px;
-  overflow: hidden;
-  border-radius: var(--radius-pill);
-  background: var(--color-line);
-}
-
-.projects__timer-bar {
-  display: block;
-  height: 100%;
-  background: var(--color-ink);
+.projects__fill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #fff;
   transform-origin: left;
-  animation: timer linear both paused;
+  animation: fill linear both paused;
 
   &.is-running {
     animation-play-state: running;
   }
 }
 
-.projects__viewport {
-  position: relative;
-  display: grid;
-  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
-  flex: 1;
-  min-height: 0;
-  overflow: hidden;
-
-  > * {
-    grid-area: 1 / 1;
-  }
-}
-
-.slide-next-enter-active,
-.slide-next-leave-active,
-.slide-prev-enter-active,
-.slide-prev-leave-active {
-  transition:
-    transform var(--duration-slower) var(--ease-out),
-    opacity var(--duration-slower) var(--ease-out),
-    filter var(--duration-slower) var(--ease-out);
-}
-
-.slide-next-enter-from,
-.slide-prev-leave-to {
-  transform: translateX(100%);
-}
-
-.slide-next-leave-to,
-.slide-prev-enter-from {
-  transform: translateX(-100%);
-}
-
-.slide-next-enter-from,
-.slide-next-leave-to,
-.slide-prev-enter-from,
-.slide-prev-leave-to {
-  opacity: 0;
-  filter: blur(var(--blur-md));
-}
-
-@keyframes timer {
+@keyframes fill {
   from {
     transform: scaleX(0);
   }
+
   to {
     transform: scaleX(1);
+  }
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
   }
 }
 </style>

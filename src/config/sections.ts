@@ -14,3 +14,7 @@ export const TIMINGS = {
   navLinger: 3000,
   aboutPhoto: 1700,
 }
+
+export const PROJECT_TEXT = {
+  maxColumns: 3,
+}

@@ -3,7 +3,7 @@ import { onMounted, useTemplateRef, watch } from 'vue'
 
 import { useReducedMotion } from '@/composables/useMediaQuery'
 
-defineProps<{ src: string; poster?: string }>()
+const props = defineProps<{ src: string; poster?: string; paused?: boolean }>()
 
 const video = useTemplateRef<HTMLVideoElement>('video')
 const reducedMotion = useReducedMotion()
@@ -12,12 +12,12 @@ const sync = () => {
   const element = video.value
   if (!element) return
   element.muted = true
-  if (reducedMotion.value) element.pause()
+  if (reducedMotion.value || props.paused) element.pause()
   else element.play().catch(() => undefined)
 }
 
 onMounted(sync)
-watch(reducedMotion, sync)
+watch([reducedMotion, () => props.paused], sync)
 </script>
 
 <template>

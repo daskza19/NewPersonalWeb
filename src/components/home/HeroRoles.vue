@@ -40,35 +40,18 @@ useInterval(() => {
 
 <style scoped lang="scss">
 .chip {
-  --role-ink: var(--color-ink);
   --swap-ease: var(--ease-bounce);
 
   display: inline-grid;
   padding: 0.35em 1em 0.35em 0.35em;
-  border: 1px solid var(--color-glass-border);
   border-radius: var(--radius-pill);
-  box-shadow: var(--shadow-soft);
   font-size: var(--font-size-role);
   font-weight: var(--font-weight-medium);
   letter-spacing: var(--letter-spacing-snug);
-  color: var(--role-ink);
   transition:
     background-color var(--duration-slow) var(--ease-out),
     color var(--duration-slow) var(--ease-out);
-  @include glass(
-    color-mix(
-      in srgb,
-      var(--role-color, var(--color-surface)) var(--role-chip-opacity),
-      transparent
-    )
-  );
-
-  @supports (color: oklch(from red l c h)) {
-    --role-ink: oklch(
-      from var(--role-color, var(--color-ink)) var(--role-ink-lightness)
-        calc(c * var(--role-ink-chroma)) h
-    );
-  }
+  @include tinted-glass(var(--role-color, var(--color-surface)));
 
   > * {
     grid-area: 1 / 1;

@@ -5,8 +5,8 @@ import { type RouteLocationRaw, RouterLink } from 'vue-router'
 const props = withDefaults(
   defineProps<{
     to?: RouteLocationRaw
-    variant?: 'solid' | 'glass' | 'ghost'
-    size?: 'sm' | 'md'
+    variant?: 'solid' | 'glass' | 'ghost' | 'tinted'
+    size?: 'sm' | 'md' | 'chip'
     type?: 'button' | 'submit'
     disabled?: boolean
   }>(),
@@ -68,6 +68,13 @@ const attrs = computed(() =>
   font-size: var(--font-size-xs);
 }
 
+.button--chip {
+  min-height: calc(2.4em + 2px);
+  padding: 0 1em;
+  gap: 0.55em;
+  font-size: var(--font-size-role);
+}
+
 .button--solid {
   background: var(--color-ink);
   color: var(--color-bg);
@@ -84,6 +91,14 @@ const attrs = computed(() =>
 
   @include hover {
     background: var(--color-surface);
+  }
+}
+
+.button--tinted {
+  @include tinted-glass(var(--button-tint, var(--color-surface)));
+
+  @include hover {
+    background: var(--button-tint, var(--color-surface));
   }
 }
 

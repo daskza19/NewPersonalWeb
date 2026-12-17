@@ -3,7 +3,7 @@ import rolesManifest from '@/data/roles.json'
 import timelineManifest from '@/data/timeline.json'
 import type { HeroRole, Project, TimelineEntry, TimelineYear } from '@/types/content'
 
-export const projects: Project[] = projectsManifest
+export const projects = projectsManifest as Project[]
 
 export const roles: HeroRole[] = rolesManifest
 

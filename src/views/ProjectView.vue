@@ -3,8 +3,8 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, useRouter } from 'vue-router'
 
-import ProjectColumns from '@/components/project/ProjectColumns.vue'
 import ProjectMetaBar from '@/components/project/ProjectMetaBar.vue'
+import ProjectText from '@/components/project/ProjectText.vue'
 import AppButton from '@/components/ui/AppButton.vue'
 import ArrowIcon from '@/components/ui/ArrowIcon.vue'
 import MediaVideo from '@/components/ui/MediaVideo.vue'
@@ -69,7 +69,7 @@ const goBack = () => {
         <h1 class="project__title">{{ t(project.title) }}</h1>
         <p class="project__headline">{{ t(project.headline) }}</p>
       </div>
-      <ProjectColumns :columns="project.columns" />
+      <ProjectText :text="t(project.text)" />
     </section>
     <dl class="project__details">
       <div v-for="detail in details" :key="detail.label" class="project__detail">

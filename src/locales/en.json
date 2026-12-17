@@ -6,9 +6,9 @@
   },
   "languages": {
     "label": "Language",
-    "ca": { "short": "CA", "name": "Catalan" },
-    "es": { "short": "ES", "name": "Spanish" },
-    "en": { "short": "EN", "name": "English" }
+    "ca": { "name": "Catalan" },
+    "es": { "name": "Spanish" },
+    "en": { "name": "English" }
   },
   "nav": {
     "label": "Page sections",
@@ -76,6 +76,9 @@
   "projects": {
     "eyebrow": "Projects",
     "more": "Learn more",
+    "watchVideo": "Watch video",
+    "closeVideo": "Close video",
+    "videoTitle": "{project} video",
     "next": "Next project",
     "back": "Back to projects",
     "role": "Role",
@@ -87,11 +90,7 @@
         "title": "Soulters",
         "category": "Concept art · Worldbuilding",
         "headline": "Souls and monsters",
-        "columns": {
-          "one": "Soulters blends the words “soul” and “monster”. It is a fantasy world inspired by Terres de l'Ebre, a region of southern Catalonia full of natural landscapes.",
-          "two": "A nation that, thanks to the ARBO power, has evolved by fusing with the surrounding creatures, while several legends frighten its people.",
-          "three": "In 2022 I made the first concept book with the main characters and the first Soulters. I am now expanding it with more characters and story."
-        },
+        "text": "**Soulters** blends the words “soul” and “monster”. It is a **fantasy world inspired by Terres de l'Ebre**, a region of southern Catalonia full of natural landscapes.\n\nA nation that, thanks to the **ARBO power**, has evolved by fusing with the surrounding creatures, while several legends frighten its people.\n\nIn 2022 I made the **first concept book** with the main characters and the first Soulters. I am now expanding it with **more characters and story**.",
         "role": "Concept artist and worldbuilding",
         "team": "Personal project"
       },
@@ -99,11 +98,7 @@
         "title": "The Mandalorian: Ashes of the Empire",
         "category": "Video game · Custom engine",
         "headline": "Ranged roguelite",
-        "columns": {
-          "one": "A fast-paced roguelite focused on ranged combat and constant repositioning. The player controls Din Djarin, the Mandalorian.",
-          "two": "Before a crucial mission, Mando shares a drink with his allies and recalls the crusade he once led against Moff Gideon.",
-          "three": "Built on a custom engine over three and a half months by a team of 30 people. I was the main person in charge of character concept art and UI."
-        },
+        "text": "A **fast-paced roguelite** focused on ranged combat and constant repositioning. The player controls **Din Djarin, the Mandalorian**.\n\n**Before a crucial mission**, Mando shares a drink with his allies and looks back on the crusade he once led against Moff Gideon.\n\nBuilt on a custom engine over three and a half months by a **team of 30 people**. I was the main person in charge of **character concept art and UI**.",
         "role": "Character concept art and UI",
         "team": "30 people"
       },
@@ -111,11 +106,7 @@
         "title": "Between Worlds",
         "category": "Video game · Demo",
         "headline": "Jumping between dimensions",
-        "columns": {
-          "one": "A demo where you control a hero able to travel through dimensional portals that change how you use the terrain.",
-          "two": "Each portal unlocks new mechanics: climbing vines, jumping through rings of fire and more. There are plans to remake it in Unity.",
-          "three": "Made by two people in three months. I was the base character artist, the main C++ programmer and the person in charge of the trailer."
-        },
+        "text": "A **demo** where you control a hero able to **travel through dimensional portals**, each one changing the way you can use the terrain around you.\n\nEach portal **unlocks new mechanics**: climbing vines, jumping through rings of fire and much more. There are plans to **remake it in Unity**.\n\nMade by **two people in three months**. I was the base character artist, the **main C++ programmer** and the person in charge of the trailer.",
         "role": "Art, C++ programming and trailer",
         "team": "2 people"
       },
@@ -123,11 +114,7 @@
         "title": "Mythology Parade",
         "category": "Video game · RTS",
         "headline": "Impose your faith",
-        "columns": {
-          "one": "An RTS where the main goal is to impose your religion over every other civilisation.",
-          "two": "Manage your resources wisely and choose your path: a chaotic one, defeating enemies, or a peaceful one.",
-          "three": "Made by 8 people in three months. I was the art director: UI, character sprites, image optimisation and trailer."
-        },
+        "text": "An **RTS**, a real-time strategy game, where the main goal is to **impose your religion** over all the other civilisations in the game.\n\nYou have to **manage your resources** wisely and choose which path leads to victory: a **chaotic** one, defeating enemies, or a **peaceful** one.\n\nMade by **8 people in three months**. I was the **art director**: interface, character sprites, image optimisation and the game's trailer.",
         "role": "Art direction and trailer",
         "team": "8 people"
       },
@@ -135,18 +122,13 @@
         "title": "The Witcher: concept map",
         "category": "3D environment",
         "headline": "A new corner of the Continent",
-        "columns": {
-          "one": "A 3D Environments project with a clear goal: create a brand new setting for a game based on the world of The Witcher.",
-          "two": "The trailer shows different moments of the player's journey through the map and how the space unfolds.",
-          "three": "Team members also appear, explaining the development and some of the design and art decisions."
-        },
+        "text": "A **3D Environments** project made with a university team and a clear goal: create a **brand new setting for a game** based on the world of The Witcher.\n\nThe **trailer** shows different moments of the player's journey through the map and how the **space unfolds** as they move forward.\n\nTeam members also appear, explaining the development and some of the **design and art decisions** we made along the way.",
         "role": "3D environment design",
         "team": "University team"
       }
     }
   },
   "contact": {
-    "eyebrow": "Contact",
     "title": "Let's talk?",
     "intro": "Got a project, an idea or just want to say hi? Write to me and I will get back to you soon.",
     "fields": {

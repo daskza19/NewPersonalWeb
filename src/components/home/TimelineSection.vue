@@ -5,7 +5,7 @@ import { useI18n } from 'vue-i18n'
 import TimelineCard from '@/components/home/TimelineCard.vue'
 import VerticalSwap from '@/components/ui/VerticalSwap.vue'
 import { useScrollProgress } from '@/composables/useScrollProgress'
-import { timeline, timelineEntries } from '@/data'
+import { timelineEntries } from '@/data'
 import { asset } from '@/utils/asset'
 import { preloadImages } from '@/utils/preload'
 
@@ -27,21 +27,14 @@ onMounted(() => preloadImages(timelineEntries.map((item) => asset(item.photo))))
 </script>
 
 <template>
-  <section id="timeline" ref="track" class="timeline" :style="{ '--steps': total }">
+  <section
+    id="timeline"
+    ref="track"
+    class="timeline"
+    :style="{ '--steps': total }"
+    :aria-label="t('timeline.eyebrow')"
+  >
     <div class="timeline__sticky">
-      <header class="timeline__header">
-        <span class="timeline__eyebrow">{{ t('timeline.eyebrow') }}</span>
-        <ol class="timeline__years">
-          <li
-            v-for="(group, index) in timeline"
-            :key="group.year"
-            class="timeline__tick"
-            :class="{ 'is-active': index === entry.yearIndex, 'is-past': index < entry.yearIndex }"
-          >
-            {{ group.year }}
-          </li>
-        </ol>
-      </header>
       <div class="timeline__body">
         <VerticalSwap class="timeline__year" :swap-key="entry.year" :direction="direction">
           {{ entry.year }}
@@ -70,43 +63,6 @@ onMounted(() => preloadImages(timelineEntries.map((item) => asset(item.photo))))
   margin: 0 auto;
   padding: calc(var(--header-height) + var(--space-3)) var(--space-gutter) var(--space-6);
   overflow: hidden;
-}
-
-.timeline__header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
-}
-
-.timeline__eyebrow {
-  @include eyebrow;
-}
-
-.timeline__years {
-  display: flex;
-  gap: var(--space-3);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: var(--font-size-xs);
-  font-variant-numeric: tabular-nums;
-  color: var(--color-faint);
-}
-
-.timeline__tick {
-  position: relative;
-  transition: color var(--duration-base) var(--ease-out);
-
-  &.is-past {
-    color: var(--color-muted);
-  }
-
-  &.is-active {
-    color: var(--color-ink);
-    font-weight: var(--font-weight-semibold);
-  }
 }
 
 .timeline__body {

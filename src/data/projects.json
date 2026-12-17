@@ -5,16 +5,14 @@
     "title": "projects.items.soulters.title",
     "category": "projects.items.soulters.category",
     "headline": "projects.items.soulters.headline",
-    "columns": [
-      "projects.items.soulters.columns.one",
-      "projects.items.soulters.columns.two",
-      "projects.items.soulters.columns.three"
-    ],
+    "text": "projects.items.soulters.text",
     "role": "projects.items.soulters.role",
     "team": "projects.items.soulters.team",
     "video": "media/projects/soulters/banner.webm",
     "poster": "media/projects/soulters/poster.webp",
-    "logo": "media/projects/soulters/logo.webp"
+    "logo": "media/projects/soulters/logo.webp",
+    "color": "#e4d7f5",
+    "cta": "page"
   },
   {
     "slug": "mandalorian",
@@ -22,16 +20,14 @@
     "title": "projects.items.mandalorian.title",
     "category": "projects.items.mandalorian.category",
     "headline": "projects.items.mandalorian.headline",
-    "columns": [
-      "projects.items.mandalorian.columns.one",
-      "projects.items.mandalorian.columns.two",
-      "projects.items.mandalorian.columns.three"
-    ],
+    "text": "projects.items.mandalorian.text",
     "role": "projects.items.mandalorian.role",
     "team": "projects.items.mandalorian.team",
     "video": "media/projects/mandalorian/banner.webm",
     "poster": "media/projects/mandalorian/poster.webp",
-    "logo": "media/projects/mandalorian/logo.webp"
+    "logo": "media/projects/mandalorian/logo.webp",
+    "color": "#efe2cc",
+    "cta": "page"
   },
   {
     "slug": "between-worlds",
@@ -39,16 +35,14 @@
     "title": "projects.items.betweenWorlds.title",
     "category": "projects.items.betweenWorlds.category",
     "headline": "projects.items.betweenWorlds.headline",
-    "columns": [
-      "projects.items.betweenWorlds.columns.one",
-      "projects.items.betweenWorlds.columns.two",
-      "projects.items.betweenWorlds.columns.three"
-    ],
+    "text": "projects.items.betweenWorlds.text",
     "role": "projects.items.betweenWorlds.role",
     "team": "projects.items.betweenWorlds.team",
     "video": "media/projects/between-worlds/banner.webm",
     "poster": "media/projects/between-worlds/poster.webp",
-    "logo": "media/projects/between-worlds/logo.webp"
+    "logo": "media/projects/between-worlds/logo.webp",
+    "color": "#d3e3ef",
+    "cta": "page"
   },
   {
     "slug": "mythology-parade",
@@ -56,16 +50,15 @@
     "title": "projects.items.mythologyParade.title",
     "category": "projects.items.mythologyParade.category",
     "headline": "projects.items.mythologyParade.headline",
-    "columns": [
-      "projects.items.mythologyParade.columns.one",
-      "projects.items.mythologyParade.columns.two",
-      "projects.items.mythologyParade.columns.three"
-    ],
+    "text": "projects.items.mythologyParade.text",
     "role": "projects.items.mythologyParade.role",
     "team": "projects.items.mythologyParade.team",
     "video": "media/projects/mythology-parade/banner.webm",
     "poster": "media/projects/mythology-parade/poster.webp",
-    "logo": "media/projects/mythology-parade/logo.webp"
+    "logo": "media/projects/mythology-parade/logo.webp",
+    "color": "#f3e3bf",
+    "cta": "video",
+    "youtube": "https://www.youtube.com/watch?v=pljsC0pNg7A"
   },
   {
     "slug": "the-witcher",
@@ -73,15 +66,14 @@
     "title": "projects.items.theWitcher.title",
     "category": "projects.items.theWitcher.category",
     "headline": "projects.items.theWitcher.headline",
-    "columns": [
-      "projects.items.theWitcher.columns.one",
-      "projects.items.theWitcher.columns.two",
-      "projects.items.theWitcher.columns.three"
-    ],
+    "text": "projects.items.theWitcher.text",
     "role": "projects.items.theWitcher.role",
     "team": "projects.items.theWitcher.team",
     "video": "media/projects/the-witcher/banner.webm",
     "poster": "media/projects/the-witcher/poster.webp",
-    "logo": "media/projects/the-witcher/logo.webp"
+    "logo": "media/projects/the-witcher/logo.webp",
+    "color": "#f2d3cc",
+    "cta": "video",
+    "youtube": "https://www.youtube.com/watch?v=8HHIFswmqyM"
   }
 ]

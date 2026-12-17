@@ -16,18 +16,23 @@ export interface TimelineEntry extends TimelineExperience {
   yearTotal: number
 }
 
+export type ProjectCta = 'page' | 'video'
+
 export interface Project {
   slug: string
   year: number
   title: string
   category: string
   headline: string
-  columns: string[]
+  text: string
   role: string
   team: string
   video: string
   poster: string
   logo: string
+  color: string
+  cta: ProjectCta
+  youtube?: string
 }
 
 export interface HeroRole {

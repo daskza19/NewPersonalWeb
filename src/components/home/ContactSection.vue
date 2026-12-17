@@ -11,7 +11,6 @@ const { t } = useI18n()
   <section id="contact" class="contact">
     <div class="contact__inner">
       <header class="contact__intro">
-        <span class="contact__eyebrow">{{ t('contact.eyebrow') }}</span>
         <h2 class="contact__title">{{ t('contact.title') }}</h2>
         <p class="contact__text">{{ t('contact.intro') }}</p>
       </header>
@@ -49,10 +48,6 @@ const { t } = useI18n()
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
-}
-
-.contact__eyebrow {
-  @include eyebrow;
 }
 
 .contact__title {

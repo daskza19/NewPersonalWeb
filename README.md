@@ -86,7 +86,11 @@ En `tokens.scss`: `--font-size-hero` (tamaño de «PortFolio»), `--hero-portrai
 
 ### Proyectos
 
-`src/data/projects.json`: cada proyecto tiene `slug` (URL `/projects/<slug>`), `year`, keys de i18n (`title`, `category`, `headline`, `columns` ×3, `role`, `team`) y rutas a `video` (`.webm`), `poster` y `logo` dentro de `public/media/projects/<slug>/`. La sección y la página de detalle se generan solas a partir del manifest.
+`src/data/projects.json`: cada proyecto tiene `slug` (URL `/projects/<slug>`), `year`, keys de i18n (`title`, `category`, `headline`, `text`, `role`, `team`) y rutas a `video` (`.webm`), `poster` y `logo` dentro de `public/media/projects/<slug>/`, `color`: el color pastel del botón, y `cta`, que decide qué hace ese botón: `"page"` («Saber más», lleva a la página del proyecto) o `"video"` («Ver vídeo», abre en una ventana el vídeo de YouTube de `"youtube"`, que acepta el enlace normal, el de `youtu.be`, el de shorts o solo el ID). Mientras el vídeo está abierto, el carrusel se pausa. El botón tiene el mismo estilo y tamaño que el chip del hero; su texto se oscurece solo a partir de `color`. La sección y la página de detalle se generan solas a partir del manifest.
+
+El `text` de cada proyecto es un único texto en los JSON de idioma; los párrafos se separan con una línea en blanco (`\n\n`). Cada párrafo es una columna (máximo `PROJECT_TEXT.maxColumns`, en `src/config/sections.ts`): con 3 párrafos ocupa 3 columnas y con 2, dos. Para que queden equilibradas, escribe párrafos de largo parecido (~130-160 caracteres). Las negritas se marcan con `**texto**`. En ordenador la info se organiza en 4 columnas (logo + 3 de texto) y el texto queda centrado dentro de las 3; el hueco del texto y el banner miden lo mismo en todos los proyectos (se reserva el del texto más alto). La fila de logo + texto ocupa todo el ancho de la pantalla; su margen lateral es `--projects-info-inline` (`tokens.scss`). Al cambiar de proyecto, el logo y el texto se intercambian con la misma animación vertical que el chip del hero (`VerticalSwap`), sin rebote.
+
+En la home, el banner ocupa todo el ancho y se pasa arrastrando (ratón o dedo), con las flechas del teclado o con los puntos; el punto actual se llena durante `TIMINGS.projectAutoplay` (`src/config/sections.ts`) y al llenarse pasa al siguiente proyecto. La sección hace de imán al acercarse con el scroll (`useScrollMagnet`, rango del 30 % de la pantalla).
 
 ### Diseño
 
@@ -94,7 +98,7 @@ Todos los tamaños de letra, espaciados, radios, colores, blur, sombras, tiempos
 
 Las curvas de animación son `--ease-out` y `--ease-in-out` (sin rebote). La única animación con rebote es el cambio de cargo del chip del hero, con `--ease-bounce` (el 4º valor del `cubic-bezier` controla cuánto se pasa: `1` = sin rebote, `1.25` ≈ 9%).
 
-El cursor en ordenador (ratón) se define con `--cursor` (por defecto `crosshair`); enlaces y botones mantienen la mano y los campos de texto el cursor de texto. La barra de secciones de la derecha solo aparece a partir de tablet (`md`).
+El cursor en ordenador (ratón) se define con `--cursor` (por defecto `crosshair`); enlaces y botones mantienen la mano y los campos de texto el cursor de texto. La barra de secciones de la derecha solo aparece a partir de tablet (`md`). El selector de idioma muestra banderas (`src/assets/flags/<idioma>.webp`, una por cada código de `LOCALES`): la seleccionada en color y el resto en blanco y negro; usa `--color-track` para el fondo y `--color-paper` para la opción activa.
 
 Fondo pixelado (también en `tokens.scss`, se aplica al recargar):
 

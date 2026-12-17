@@ -6,9 +6,9 @@
   },
   "languages": {
     "label": "Idioma",
-    "ca": { "short": "CA", "name": "Catalán" },
-    "es": { "short": "ES", "name": "Castellano" },
-    "en": { "short": "EN", "name": "Inglés" }
+    "ca": { "name": "Catalán" },
+    "es": { "name": "Castellano" },
+    "en": { "name": "Inglés" }
   },
   "nav": {
     "label": "Secciones de la página",
@@ -76,6 +76,9 @@
   "projects": {
     "eyebrow": "Proyectos",
     "more": "Saber más",
+    "watchVideo": "Ver vídeo",
+    "closeVideo": "Cerrar el vídeo",
+    "videoTitle": "Vídeo de {project}",
     "next": "Siguiente proyecto",
     "back": "Volver a proyectos",
     "role": "Rol",
@@ -87,11 +90,7 @@
         "title": "Soulters",
         "category": "Concept art · Worldbuilding",
         "headline": "Almas y monstruos",
-        "columns": {
-          "one": "Soulters nace de la unión de las palabras «soul» y «monster». Es un mundo fantástico inspirado en las Terres de l'Ebre, donde predominan los paisajes naturales.",
-          "two": "Una nación que, gracias al poder ARBO, ha evolucionado fusionándose con las criaturas de su entorno, mientras varias leyendas atemorizan a la población.",
-          "three": "En 2022 creé el primer concept book con los personajes principales y los primeros Soulters. Ahora lo estoy ampliando con más personajes e historia."
-        },
+        "text": "**Soulters** nace de la unión de las palabras «soul» y «monster». Es un **mundo fantástico inspirado en las Terres de l'Ebre**, donde predominan los paisajes naturales.\n\nUna nación que, gracias al **poder ARBO**, ha evolucionado fusionándose con las criaturas de su entorno, mientras varias leyendas atemorizan a la población.\n\nEn 2022 creé el **primer concept book** con los personajes principales y los primeros Soulters. Ahora lo estoy ampliando con **más personajes e historia**.",
         "role": "Concept artist y worldbuilding",
         "team": "Proyecto personal"
       },
@@ -99,11 +98,7 @@
         "title": "The Mandalorian: Ashes of the Empire",
         "category": "Videojuego · Motor propio",
         "headline": "Roguelite a distancia",
-        "columns": {
-          "one": "Un roguelite de ritmo rápido con énfasis en el combate a distancia y el reposicionamiento constante. El jugador controla a Din Djarin, el Mandaloriano.",
-          "two": "Antes de una misión crucial, Mando comparte una bebida con sus aliados y recuerda la cruzada que emprendió contra Moff Gideon.",
-          "three": "Desarrollado en un motor propio durante tres meses y medio por un equipo de 30 personas. Fui el principal responsable del concept art de personajes y de la UI."
-        },
+        "text": "Un **roguelite de ritmo rápido** con énfasis en el combate a distancia y el reposicionamiento constante. El jugador controla a **Din Djarin, el Mandaloriano**.\n\n**Antes de una misión crucial**, Mando comparte una bebida con sus aliados y recuerda la cruzada que emprendió contra Moff Gideon.\n\nDesarrollado en un motor propio durante tres meses y medio por un **equipo de 30 personas**. Fui el principal responsable del **concept art de personajes y de la UI**.",
         "role": "Concept art de personajes y UI",
         "team": "30 personas"
       },
@@ -111,11 +106,7 @@
         "title": "Between Worlds",
         "category": "Videojuego · Demo",
         "headline": "Saltar entre dimensiones",
-        "columns": {
-          "one": "Una demo en la que controlas a un protagonista capaz de viajar entre portales dimensionales que cambian la forma de aprovechar el terreno.",
-          "two": "Cada portal desbloquea mecánicas nuevas: trepar por lianas, atravesar anillos de fuego y mucho más. Hay intención de rehacerlo con Unity.",
-          "three": "Hecho por dos personas en tres meses. Fui el artista base del personaje, el programador principal en C++ y el encargado del tráiler."
-        },
+        "text": "Una **demo** en la que controlas a un protagonista capaz de **viajar entre portales dimensionales** que cambian la forma de aprovechar el terreno que te rodea.\n\nCada portal **desbloquea mecánicas nuevas**: trepar por lianas, atravesar anillos de fuego y mucho más. Hay intención de **rehacerlo con Unity**.\n\nHecho por **dos personas en tres meses**. Fui el artista base del personaje, el **programador principal en C++** y el encargado del tráiler.",
         "role": "Arte, programación C++ y tráiler",
         "team": "2 personas"
       },
@@ -123,11 +114,7 @@
         "title": "Mythology Parade",
         "category": "Videojuego · RTS",
         "headline": "Impón tu fe",
-        "columns": {
-          "one": "Un RTS en el que el objetivo principal es imponer tu religión por encima del resto de civilizaciones.",
-          "two": "Hay que gestionar bien los recursos y elegir el camino: uno caótico, eliminando enemigos, o uno pacífico.",
-          "three": "Hecho por 8 personas en tres meses. Fui el director de arte: UI, sprites de personajes, optimización de imágenes y tráiler."
-        },
+        "text": "Un **RTS**, un juego de estrategia en tiempo real, en el que el objetivo principal es **imponer tu religión** por encima del resto de civilizaciones.\n\nHay que **gestionar bien los recursos** y elegir qué camino seguir para ganar: uno **caótico**, eliminando a los enemigos, o uno **pacífico**.\n\nHecho por **8 personas en tres meses**. Fui el **director de arte**: interfaz, sprites de los personajes, optimización de las imágenes y el tráiler del juego.",
         "role": "Dirección de arte y tráiler",
         "team": "8 personas"
       },
@@ -135,18 +122,13 @@
         "title": "The Witcher: mapa conceptual",
         "category": "Escenario 3D",
         "headline": "Un nuevo rincón del Continente",
-        "columns": {
-          "one": "Proyecto de Escenarios 3D con un objetivo claro: crear un escenario nuevo para un juego basado en el mundo de The Witcher.",
-          "two": "El tráiler muestra distintos momentos del recorrido del jugador por el mapa y cómo se descubre el espacio.",
-          "three": "También aparecen los miembros del equipo explicando el desarrollo y algunas decisiones de diseño y arte."
-        },
+        "text": "Proyecto de **Escenarios 3D** hecho con un equipo universitario y un objetivo claro: crear un **escenario nuevo para un juego** basado en el mundo de The Witcher.\n\nEl **tráiler** muestra distintos momentos del recorrido del jugador por el mapa y cómo se va **descubriendo el espacio** a medida que se avanza.\n\nTambién aparecen los **miembros del equipo** explicando el desarrollo y algunas de las **decisiones de diseño y arte** que tomamos.",
         "role": "Diseño de escenario 3D",
         "team": "Equipo universitario"
       }
     }
   },
   "contact": {
-    "eyebrow": "Contacto",
     "title": "¿Hablamos?",
     "intro": "¿Tienes un proyecto, una idea o simplemente quieres saludar? Escríbeme y te responderé pronto.",
     "fields": {

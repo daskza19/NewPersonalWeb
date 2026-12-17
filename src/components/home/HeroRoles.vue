@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 
+import AppChip from '@/components/ui/AppChip.vue'
 import VerticalSwap from '@/components/ui/VerticalSwap.vue'
 import { useInterval } from '@/composables/useInterval'
 import { TIMINGS } from '@/config/sections'
@@ -21,7 +22,7 @@ useInterval(() => {
 
 <template>
   <p class="roles" :aria-label="t('hero.rolesLabel')">
-    <span class="chip" :style="{ '--role-color': role.color }">
+    <AppChip class="roles__chip" :color="role.color">
       <span class="chip__sizer" aria-hidden="true">
         <span v-for="item in roles" :key="item.key" class="chip__content">
           <span class="chip__icon" />
@@ -34,24 +35,16 @@ useInterval(() => {
           <span class="chip__label">{{ t(role.key) }}</span>
         </span>
       </VerticalSwap>
-    </span>
+    </AppChip>
   </p>
 </template>
 
 <style scoped lang="scss">
-.chip {
+.roles .roles__chip {
   --swap-ease: var(--ease-bounce);
 
   display: inline-grid;
   padding: 0.35em 1em 0.35em 0.35em;
-  border-radius: var(--radius-pill);
-  font-size: var(--font-size-role);
-  font-weight: var(--font-weight-medium);
-  letter-spacing: var(--letter-spacing-snug);
-  transition:
-    background-color var(--duration-slow) var(--ease-out),
-    color var(--duration-slow) var(--ease-out);
-  @include tinted-glass(var(--role-color, var(--color-surface)));
 
   > * {
     grid-area: 1 / 1;
@@ -92,7 +85,7 @@ useInterval(() => {
     content: '';
     position: absolute;
     inset: 0;
-    background-color: var(--role-color);
+    background-color: var(--chip-color);
     mask: var(--role-icon) center / contain no-repeat luminance;
   }
 }

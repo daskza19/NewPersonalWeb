@@ -48,29 +48,42 @@
     "eyebrow": "Timeline",
     "items": {
       "citm": {
-        "title": "Degree in Video Game Design and Development",
-        "description": "I start at **CITM in Terrassa**, a degree highly specialised in design and programming. Meanwhile, I teach myself **digital art**."
+        "title": "Bachelor's Degree in Video Game Design and Development",
+        "description": "I start my degree at **CITM in Terrassa**, a programme highly specialised in **video game design and programming**. Alongside it, I teach myself **digital art**."
+      },
+      "innovamatIntern": {
+        "title": "QA Intern at Innovamat",
+        "description": "I join **Innovamat** as a **QA intern**, ensuring the quality of interactive Primary content within an **Agile** environment. I manage bugs and test cases with **Jira**, **TestRail** and **Airtable**."
       },
       "innovamatQa": {
-        "title": "QA at Innovamat",
-        "description": "I join **Innovamat** as a QA intern, looking after the quality of the interactive Primary content within **Agile** processes."
-      },
-      "mandalorian": {
-        "title": "The Mandalorian: Ashes of the Empire",
-        "description": "Lead of **character concept art and UI** for a roguelite built on a custom engine by a team of **30 people**."
+        "title": "QA Engineer at Innovamat",
+        "description": "I join the team full-time as a **QA Engineer** and focus on **process automation**: I build a **CI/CD** pipeline with **Python** and **Jenkins** that produces **Unity** builds of both the full app and specific parts of it; I also create status dashboards in **Google Sheets** and develop **automated end-to-end tests** with **Playwright**."
       },
       "soulters": {
-        "title": "Concept book: Soulters",
-        "description": "I create my first **concept book** for a fictional video game and get feedback from industry professionals."
+        "title": "Soulters: Artbook (v1)",
+        "description": "I create my first **concept book** for a fictional video game and refine it with **feedback from industry professionals**. I plan the project in **ClickUp** and handle illustration and layout with **Adobe Creative Cloud** and **Procreate**."
       },
-      "productEngineer": {
-        "title": "Product Engineer",
-        "description": "I connect **quality, design and development** to build features with product judgement from start to finish."
+      "socialpoint": {
+        "title": "LiveOps Specialist at Socialpoint",
+        "description": "Eager to take on new challenges, I join **Socialpoint** as a **LiveOps Specialist** for **Monster Legends**. I run the live game with in-house tools, including the design and execution of **A/B tests**. In parallel, I drive a **LiveOps automation** project with **Go** and **Python**."
       },
-      "productOwner": {
-        "title": "Product Owner and LiveOps",
-        "description": "I define the roadmap, prioritise with data and coordinate **live operations** so the product evolves every week."
+      "betweenWorlds": {
+        "title": "Between Worlds at the VIBEZZ festival",
+        "description": "We present a **playable demo** of **Between Worlds**, a platformer built with **Unity**, at the Catalan video game festival **VIBEZZ**. In a team of **7 people**, I lead **art direction**, **marketing**, **project management** and **merchandising**. We win **Best Game of the festival** and are interviewed on television."
+      },
+      "mathewQa": {
+        "title": "QA Engineer at Mathew",
+        "description": "Looking for the pace of a small company, I join **Mathew** (Adaptical S.L.) as the team's **sole QA**. Mathew is a platform that uses **AI** to support everyday school life for teachers, students and administrators. I manage bug tickets and build a solid **test automation** foundation with **Playwright**."
+      },
+      "mathewProduct": {
+        "title": "Product Owner & Product Engineer at Mathew",
+        "description": "I move into a new role supporting the **full-stack** team in building **internal tools**. I create an **internal portal** that cuts the waiting time for customer tickets by almost **70%** and streamlines customer management. I develop with **TypeScript**, **Vue** and **Python**, supported by **AI assistants**."
       }
+    },
+    "types": {
+      "studies": "Education",
+      "work": "Work",
+      "personal": "Personal project"
     }
   },
   "projects": {

@@ -1,6 +1,13 @@
+export type TimelineType = 'studies' | 'work' | 'personal'
+
+export interface TimelineTypeStyle {
+  color: string
+}
+
 export interface TimelineExperience {
   title: string
   description: string
+  type: TimelineType
   photo: string
 }
 
@@ -12,6 +19,7 @@ export interface TimelineYear {
 export interface TimelineEntry extends TimelineExperience {
   year: number
   yearIndex: number
+  color: string
 }
 
 export type ProjectCta = 'page' | 'video'

@@ -49,28 +49,41 @@
     "items": {
       "citm": {
         "title": "Grau en Disseny i Desenvolupament de Videojocs",
-        "description": "Començo al **CITM de Terrassa**, una carrera molt especialitzada en disseny i programació. En paral·lel aprenc **art digital** de manera autodidacta."
+        "description": "Començo el grau al **CITM de Terrassa**, una formació molt especialitzada en **disseny i programació de videojocs**. En paral·lel, em formo de manera autodidacta en **art digital**."
+      },
+      "innovamatIntern": {
+        "title": "QA en pràctiques a Innovamat",
+        "description": "M'incorporo a **Innovamat** com a **QA en pràctiques** per garantir la qualitat del contingut interactiu de Primària en un entorn **Agile**. Gestiono incidències i casos de prova amb **Jira**, **TestRail** i **Airtable**."
       },
       "innovamatQa": {
-        "title": "QA a Innovamat",
-        "description": "Entro a **Innovamat** com a QA en pràctiques, vetllant per la qualitat del contingut interactiu de Primària dins de processos **Agile**."
-      },
-      "mandalorian": {
-        "title": "The Mandalorian: Ashes of the Empire",
-        "description": "Responsable del **concept art de personatges i de la UI** en un roguelite fet amb motor propi per un equip de **30 persones**."
+        "title": "QA Engineer a Innovamat",
+        "description": "Passo a formar part de la plantilla com a **QA Engineer** i em centro en l'**automatització de processos**: implemento un sistema de builds **CI/CD** de **Unity** amb **Python** i **Jenkins**, tant de l'aplicació completa com de parts concretes; creo dashboards d'estat amb **Google Sheets** i desenvolupo **tests automatitzats end-to-end** amb **Playwright**."
       },
       "soulters": {
-        "title": "Concept book: Soulters",
-        "description": "Creo el meu primer **concept book** per a un videojoc fictici i rebo feedback de professionals del sector."
+        "title": "Soulters: Artbook (v1)",
+        "description": "Creo el meu primer **concept book** per a un videojoc fictici i el contrasto amb el **feedback de professionals del sector**. Planifico el projecte amb **ClickUp** i m'encarrego de la il·lustració i la maquetació amb **Adobe Creative Cloud** i **Procreate**."
       },
-      "productEngineer": {
-        "title": "Product Engineer",
-        "description": "Connecto **qualitat, disseny i desenvolupament** per construir funcionalitats amb criteri de producte de principi a fi."
+      "socialpoint": {
+        "title": "LiveOps Specialist a Socialpoint",
+        "description": "Amb ganes d'afrontar nous reptes, m'incorporo a **Socialpoint** com a **LiveOps Specialist** de **Monster Legends**. Mantinc el joc en viu amb eines internes, incloent-hi la definició i l'execució d'**A/B tests**. En paral·lel, impulso un projecte d'**automatització de LiveOps** amb **Go** i **Python**."
       },
-      "productOwner": {
-        "title": "Product Owner i LiveOps",
-        "description": "Defineixo el roadmap, prioritzo amb dades i coordino **operacions en viu** perquè el producte evolucioni cada setmana."
+      "betweenWorlds": {
+        "title": "Between Worlds al festival VIBEZZ",
+        "description": "Presentem una **demo jugable** de **Between Worlds**, un joc de plataformes desenvolupat amb **Unity**, al festival català de videojocs **VIBEZZ**. En un equip de **7 persones**, m'encarrego de la **direcció artística**, el **màrqueting**, la **gestió del projecte** i el **merchandising**. Guanyem el premi al **millor videojoc del festival** i ens entrevisten a la televisió."
+      },
+      "mathewQa": {
+        "title": "QA Engineer a Mathew",
+        "description": "Buscant el dinamisme d'una empresa petita, m'incorporo a **Mathew** (Adaptical S.L.) com a **únic QA** de l'equip. Mathew és una plataforma que fa servir la **IA** per facilitar el dia a dia escolar de docents, alumnes i administradors. Gestiono els tickets d'incidències i construeixo una base sòlida d'**automatització de tests** amb **Playwright**."
+      },
+      "mathewProduct": {
+        "title": "Product Owner i Product Engineer a Mathew",
+        "description": "Canvio de rol per donar suport a l'equip **full stack** en el desenvolupament d'**eines internes**. Creo un **portal intern** que redueix gairebé un **70% el temps d'espera** dels tickets de clients i en facilita la gestió. Desenvolupo amb **TypeScript**, **Vue** i **Python**, amb el suport d'**assistents d'IA**."
       }
+    },
+    "types": {
+      "studies": "Estudis",
+      "work": "Feina",
+      "personal": "Projecte personal"
     }
   },
   "projects": {

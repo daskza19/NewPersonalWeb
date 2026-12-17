@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 
+import AppChip from '@/components/ui/AppChip.vue'
 import RichText from '@/components/ui/RichText.vue'
 import type { TimelineEntry } from '@/types/content'
 import { asset } from '@/utils/asset'
@@ -20,7 +21,12 @@ const tilt = `${random(-TILT, TILT)}deg`
       <img :src="asset(entry.photo)" alt="" draggable="false" />
     </figure>
     <div class="card__text">
-      <h3 class="card__title">{{ t(entry.title) }}</h3>
+      <h3 class="card__title">
+        {{ t(entry.title) }}
+        <AppChip class="card__chip" :color="entry.color">
+          {{ t(`timeline.types.${entry.type}`) }}
+        </AppChip>
+      </h3>
       <RichText class="card__description" :text="t(entry.description)" />
     </div>
   </article>
@@ -61,6 +67,14 @@ const tilt = `${random(-TILT, TILT)}deg`
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
+}
+
+.card__text .card__chip {
+  min-height: 0;
+  padding: 0.3em 0.8em;
+  font-size: var(--font-size-sm);
+  line-height: 1;
+  vertical-align: middle;
 }
 
 .card__title {

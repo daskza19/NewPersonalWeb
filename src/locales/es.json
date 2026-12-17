@@ -49,28 +49,41 @@
     "items": {
       "citm": {
         "title": "Grado en Diseño y Desarrollo de Videojuegos",
-        "description": "Empiezo en el **CITM de Terrassa**, una carrera muy especializada en diseño y programación. En paralelo aprendo **arte digital** de forma autodidacta."
+        "description": "Empiezo el grado en el **CITM de Terrassa**, una formación muy especializada en **diseño y programación de videojuegos**. En paralelo, me formo de manera autodidacta en **arte digital**."
+      },
+      "innovamatIntern": {
+        "title": "QA en prácticas en Innovamat",
+        "description": "Me incorporo a **Innovamat** como **QA en prácticas** para garantizar la calidad del contenido interactivo de Primaria en un entorno **Agile**. Gestiono incidencias y casos de prueba con **Jira**, **TestRail** y **Airtable**."
       },
       "innovamatQa": {
-        "title": "QA en Innovamat",
-        "description": "Entro en **Innovamat** como QA en prácticas, velando por la calidad del contenido interactivo de Primaria dentro de procesos **Agile**."
-      },
-      "mandalorian": {
-        "title": "The Mandalorian: Ashes of the Empire",
-        "description": "Responsable del **concept art de personajes y de la UI** en un roguelite hecho con motor propio por un equipo de **30 personas**."
+        "title": "QA Engineer en Innovamat",
+        "description": "Paso a formar parte de la plantilla como **QA Engineer** y me centro en la **automatización de procesos**: implemento un sistema de builds **CI/CD** de **Unity** con **Python** y **Jenkins**, tanto de la aplicación completa como de partes concretas; creo dashboards de estado con **Google Sheets** y desarrollo **tests automatizados end-to-end** con **Playwright**."
       },
       "soulters": {
-        "title": "Concept book: Soulters",
-        "description": "Creo mi primer **concept book** para un videojuego ficticio y recibo feedback de profesionales del sector."
+        "title": "Soulters: Artbook (v1)",
+        "description": "Creo mi primer **concept book** para un videojuego ficticio y lo contrasto con el **feedback de profesionales del sector**. Planifico el proyecto con **ClickUp** y me encargo de la ilustración y la maquetación con **Adobe Creative Cloud** y **Procreate**."
       },
-      "productEngineer": {
-        "title": "Product Engineer",
-        "description": "Conecto **calidad, diseño y desarrollo** para construir funcionalidades con criterio de producto de principio a fin."
+      "socialpoint": {
+        "title": "LiveOps Specialist en Socialpoint",
+        "description": "Con ganas de afrontar nuevos retos, me incorporo a **Socialpoint** como **LiveOps Specialist** de **Monster Legends**. Mantengo el juego en vivo con herramientas internas, incluida la definición y ejecución de **A/B tests**. En paralelo, impulso un proyecto de **automatización de LiveOps** con **Go** y **Python**."
       },
-      "productOwner": {
-        "title": "Product Owner y LiveOps",
-        "description": "Defino el roadmap, priorizo con datos y coordino **operaciones en vivo** para que el producto evolucione cada semana."
+      "betweenWorlds": {
+        "title": "Between Worlds en el festival VIBEZZ",
+        "description": "Presentamos una **demo jugable** de **Between Worlds**, un juego de plataformas desarrollado con **Unity**, en el festival catalán de videojuegos **VIBEZZ**. En un equipo de **7 personas**, me encargo de la **dirección artística**, el **marketing**, la **gestión del proyecto** y el **merchandising**. Ganamos el premio al **mejor videojuego del festival** y nos entrevistan en televisión."
+      },
+      "mathewQa": {
+        "title": "QA Engineer en Mathew",
+        "description": "Buscando el dinamismo de una empresa pequeña, me incorporo a **Mathew** (Adaptical S.L.) como **único QA** del equipo. Mathew es una plataforma que utiliza la **IA** para facilitar el día a día escolar de docentes, alumnos y administradores. Gestiono los tickets de incidencias y construyo una base sólida de **automatización de tests** con **Playwright**."
+      },
+      "mathewProduct": {
+        "title": "Product Owner y Product Engineer en Mathew",
+        "description": "Cambio de rol para dar soporte al equipo **full stack** en el desarrollo de **herramientas internas**. Creo un **portal interno** que reduce casi un **70% el tiempo de espera** de los tickets de clientes y facilita su gestión. Desarrollo con **TypeScript**, **Vue** y **Python**, con el apoyo de **asistentes de IA**."
       }
+    },
+    "types": {
+      "studies": "Estudios",
+      "work": "Trabajo",
+      "personal": "Proyecto personal"
     }
   },
   "projects": {

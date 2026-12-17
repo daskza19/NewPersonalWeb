@@ -12,8 +12,6 @@ export interface TimelineYear {
 export interface TimelineEntry extends TimelineExperience {
   year: number
   yearIndex: number
-  position: number
-  yearTotal: number
 }
 
 export type ProjectCta = 'page' | 'video'

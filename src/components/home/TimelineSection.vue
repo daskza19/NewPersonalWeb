@@ -81,6 +81,11 @@ onMounted(() => preloadImages(timelineEntries.map((item) => asset(item.photo))))
   }
 }
 
+.timeline__card {
+  margin-block: calc(var(--space-8) * -1);
+  padding-block: var(--space-8);
+}
+
 .timeline__year {
   font-size: var(--font-size-4xl);
   font-weight: var(--font-weight-extrabold);

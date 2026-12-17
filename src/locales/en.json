@@ -46,7 +46,6 @@
   },
   "timeline": {
     "eyebrow": "Timeline",
-    "counter": "{current} of {total}",
     "items": {
       "citm": {
         "title": "Degree in Video Game Design and Development",

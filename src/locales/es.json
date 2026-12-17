@@ -46,7 +46,6 @@
   },
   "timeline": {
     "eyebrow": "Cronología",
-    "counter": "{current} de {total}",
     "items": {
       "citm": {
         "title": "Grado en Diseño y Desarrollo de Videojuegos",

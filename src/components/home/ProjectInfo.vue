@@ -47,20 +47,27 @@ const video = computed(() =>
             />
           </div>
         </VerticalSwap>
+        <AppButton
+          v-if="video"
+          class="info__cta"
+          variant="tinted"
+          size="chip"
+          @click="videoOpen = true"
+        >
+          {{ t('projects.watchVideo') }}
+          <PlayIcon />
+        </AppButton>
+        <AppButton
+          v-else
+          class="info__cta"
+          :to="{ name: 'project', params: { slug: project.slug } }"
+          variant="tinted"
+          size="chip"
+        >
+          {{ t('projects.more') }}
+          <ArrowIcon />
+        </AppButton>
       </div>
-      <AppButton v-if="video" variant="tinted" size="chip" @click="videoOpen = true">
-        {{ t('projects.watchVideo') }}
-        <PlayIcon />
-      </AppButton>
-      <AppButton
-        v-else
-        :to="{ name: 'project', params: { slug: project.slug } }"
-        variant="tinted"
-        size="chip"
-      >
-        {{ t('projects.more') }}
-        <ArrowIcon />
-      </AppButton>
     </div>
     <div class="info__stack info__text-box">
       <div class="info__sizer" aria-hidden="true">
@@ -102,13 +109,9 @@ const video = computed(() =>
 .info__brand {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-4);
+  justify-self: center;
 
   @include from(lg) {
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
     margin-right: var(--space-6);
   }
 }
@@ -138,31 +141,28 @@ const video = computed(() =>
 }
 
 .info__logo-box {
-  min-width: 0;
-  max-width: 60%;
-
-  @include from(lg) {
-    width: 100%;
-    max-width: 100%;
-  }
+  position: relative;
+  width: 100%;
+  max-width: var(--project-logo-max);
 }
 
 .info__logo {
-  height: 4rem;
-  width: auto;
-  max-width: 100%;
-  object-fit: contain;
-  object-position: left;
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: var(--radius-sm);
+}
+
+.info__cta {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  max-width: 100%;
+  translate: 0 var(--project-cta-offset);
 
   @include from(md) {
-    height: 5.5rem;
-  }
-
-  @include from(lg) {
-    width: 100%;
-    height: auto;
-    max-height: 7rem;
+    bottom: -0.5rem;
   }
 }
 

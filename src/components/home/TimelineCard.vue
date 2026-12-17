@@ -4,24 +4,22 @@ import { useI18n } from 'vue-i18n'
 import RichText from '@/components/ui/RichText.vue'
 import type { TimelineEntry } from '@/types/content'
 import { asset } from '@/utils/asset'
-import { pad } from '@/utils/math'
+import { random } from '@/utils/math'
 
 defineProps<{ entry: TimelineEntry }>()
 
+const TILT = 3
+
 const { t } = useI18n()
+const tilt = `${random(-TILT, TILT)}deg`
 </script>
 
 <template>
   <article class="card">
-    <figure class="card__photo">
+    <figure class="card__photo" :style="{ rotate: tilt }">
       <img :src="asset(entry.photo)" alt="" draggable="false" />
     </figure>
     <div class="card__text">
-      <span class="card__counter">
-        {{
-          t('timeline.counter', { current: pad(entry.position + 1), total: pad(entry.yearTotal) })
-        }}
-      </span>
       <h3 class="card__title">{{ t(entry.title) }}</h3>
       <RichText class="card__description" :text="t(entry.description)" />
     </div>
@@ -35,25 +33,27 @@ const { t } = useI18n()
 
   @include from(lg) {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-    align-items: end;
+    align-items: center;
     gap: var(--space-7);
   }
 }
 
 .card__photo {
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-float);
+  padding: calc(100% * var(--photo-border));
+  background: var(--color-paper);
+  box-shadow: var(--shadow-photo);
 
   img {
+    display: block;
     width: 100%;
-    height: 100%;
+    aspect-ratio: 16 / 10;
     object-fit: cover;
-  }
+    outline: 1px solid var(--photo-edge);
+    outline-offset: -1px;
 
-  @include from(lg) {
-    aspect-ratio: 4 / 5;
+    @include from(lg) {
+      aspect-ratio: 4 / 5;
+    }
   }
 }
 
@@ -61,10 +61,6 @@ const { t } = useI18n()
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
-}
-
-.card__counter {
-  @include eyebrow;
 }
 
 .card__title {

@@ -117,7 +117,7 @@ onMounted(() => preloadImages(projects.map((item) => asset(item.poster))))
 
 .projects__info {
   width: 100%;
-  padding: var(--space-6) var(--projects-info-inline) 0;
+  padding: var(--space-4) var(--projects-info-inline) 0;
 }
 
 .projects__viewport {

@@ -37,9 +37,10 @@
     "toolsLabel": "Herramientas que utilizo",
     "storyTitle": "Un poco de mí",
     "story": {
-      "p1": "*¡Hola!* Lorem ipsum dolor sit amet, **consectetur adipiscing elit**. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Maecenas faucibus mollis interdum, sed posuere consectetur est at lobortis.",
-      "p2": "Donec ullamcorper nulla non metus **auctor fringilla**. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum, nullam quis risus eget urna mollis ornare vel eu leo.",
-      "p3": "Aenean lacinia bibendum nulla sed consectetur. Curabitur blandit tempus porttitor. Etiam porta sem malesuada magna mollis euismod, donec sed odio dui. Morbi leo risus, porta ac consectetur ac, vestibulum at eros."
+      "p1": "*¡Hola!* Soy **Josep Sànchez Arbona**. Me apasionan la **tecnología** y el **arte**, y donde más disfruto es justo en el punto en el que se encuentran. Me considero un **perfil híbrido**: tan cómodo escribiendo código como diseñando.",
+      "p2": "Desde pequeño he sido una persona muy creativa: imaginaba mundos de fantasía y dibujaba a los personajes que los habitaban. Esa curiosidad me llevó pronto hacia la tecnología, con ganas de entender no solo cómo se ven las cosas, sino también cómo se construyen.",
+      "p3": "Me formé en **diseño y desarrollo de videojuegos** en el **CITM de Terrassa**, donde crecí como **programador**. Desde entonces he desarrollado tanto **videojuegos** como **webs**, y en paralelo me he formado de manera autodidacta como **artista gráfico**: ilustración, arte conceptual e interfaces.",
+      "p4": "Me gusta aprender constantemente y llevar lo que descubro a nuevos ámbitos. Hoy aplico esa doble mirada, **técnica y creativa**, en roles de **calidad, producto y LiveOps**."
     },
     "photoAlt": "Ilustración de Josep Sànchez Arbona"
   },

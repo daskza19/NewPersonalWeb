@@ -37,9 +37,10 @@
     "toolsLabel": "Eines que faig servir",
     "storyTitle": "Una mica de mi",
     "story": {
-      "p1": "*Hola!* Lorem ipsum dolor sit amet, **consectetur adipiscing elit**. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Maecenas faucibus mollis interdum, sed posuere consectetur est at lobortis.",
-      "p2": "Donec ullamcorper nulla non metus **auctor fringilla**. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum, nullam quis risus eget urna mollis ornare vel eu leo.",
-      "p3": "Aenean lacinia bibendum nulla sed consectetur. Curabitur blandit tempus porttitor. Etiam porta sem malesuada magna mollis euismod, donec sed odio dui. Morbi leo risus, porta ac consectetur ac, vestibulum at eros."
+      "p1": "*Hola!* Sóc en **Josep Sànchez Arbona**. M'apassionen la **tecnologia** i l'**art**, i on més gaudeixo és just al punt on es troben. Em considero un **perfil híbrid**: tan còmode escrivint codi com dissenyant.",
+      "p2": "Des de petit he estat una persona molt creativa: imaginava mons de fantasia i dibuixava els personatges que els habitaven. Aquesta curiositat em va portar aviat cap a la tecnologia, amb ganes d'entendre no només com es veuen les coses, sinó també com es construeixen.",
+      "p3": "Em vaig formar en **disseny i desenvolupament de videojocs** al **CITM de Terrassa**, on vaig créixer com a **programador**. Des d'aleshores he desenvolupat tant **videojocs** com **webs**, i en paral·lel m'he format de manera autodidacta com a **artista gràfic**: il·lustració, art conceptual i interfícies.",
+      "p4": "M'agrada aprendre constantment i portar el que descobreixo a àmbits nous. Avui aplico aquesta doble mirada, **tècnica i creativa**, en rols de **qualitat, producte i LiveOps**."
     },
     "photoAlt": "Il·lustració de Josep Sànchez Arbona"
   },

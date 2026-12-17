@@ -37,9 +37,10 @@
     "toolsLabel": "Tools I use",
     "storyTitle": "A little about me",
     "story": {
-      "p1": "*Hi!* Lorem ipsum dolor sit amet, **consectetur adipiscing elit**. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Maecenas faucibus mollis interdum, sed posuere consectetur est at lobortis.",
-      "p2": "Donec ullamcorper nulla non metus **auctor fringilla**. Vestibulum id ligula porta felis euismod semper. Cras mattis consectetur purus sit amet fermentum, nullam quis risus eget urna mollis ornare vel eu leo.",
-      "p3": "Aenean lacinia bibendum nulla sed consectetur. Curabitur blandit tempus porttitor. Etiam porta sem malesuada magna mollis euismod, donec sed odio dui. Morbi leo risus, porta ac consectetur ac, vestibulum at eros."
+      "p1": "*Hi!* I'm **Josep Sànchez Arbona**. I'm passionate about **technology** and **art**, and I'm happiest right where the two meet. I see myself as a **hybrid profile**: as comfortable writing code as I am designing.",
+      "p2": "I've always been a very creative person: as a kid I imagined fantasy worlds and drew the characters who lived in them. That curiosity soon led me to technology, wanting to understand not just how things look, but how they're built.",
+      "p3": "I studied **video game design and development** at **CITM in Terrassa**, where I grew as a **programmer**. Since then I've built both **video games** and **websites**, while teaching myself to work as a **graphic artist**: illustration, concept art and interfaces.",
+      "p4": "I love learning constantly and bringing what I discover to new fields. Today I apply that dual perspective, **technical and creative**, to roles in **quality, product and LiveOps**."
     },
     "photoAlt": "Illustration by Josep Sànchez Arbona"
   },

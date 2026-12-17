@@ -6,7 +6,7 @@ import RichText from '@/components/ui/RichText.vue'
 import { TIMINGS } from '@/config/sections'
 import { globUrls } from '@/utils/asset'
 
-const PARAGRAPHS = ['about.story.p1', 'about.story.p2', 'about.story.p3']
+const PARAGRAPHS = ['about.story.p1', 'about.story.p2', 'about.story.p3', 'about.story.p4']
 
 const { t } = useI18n()
 

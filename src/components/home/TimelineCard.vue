@@ -37,15 +37,26 @@ const tilt = `${random(-TILT, TILT)}deg`
   display: grid;
   gap: var(--space-5);
 
-  @include from(lg) {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  @include from(md) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
     gap: var(--space-7);
+  }
+
+  @include from(lg) {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   }
 }
 
 .card__photo {
+  justify-self: center;
+  width: 100%;
+  max-width: var(--timeline-photo-max);
   padding: calc(100% * var(--photo-border));
+
+  @include from(md) {
+    max-width: calc(var(--timeline-photo-height) * 0.8);
+  }
   background: var(--color-paper);
   box-shadow: var(--shadow-photo);
 
@@ -57,7 +68,7 @@ const tilt = `${random(-TILT, TILT)}deg`
     outline: 1px solid var(--photo-edge);
     outline-offset: -1px;
 
-    @include from(lg) {
+    @include from(md) {
       aspect-ratio: 4 / 5;
     }
   }

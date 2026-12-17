@@ -136,6 +136,10 @@
   --project-cta-offset: var(--space-4);
   --ruler-step: 2.75rem;
   --ruler-tick: 1.75rem;
+  --ruler-reserve: 10.5rem;
+  --timeline-photo-max: 28rem;
+  --timeline-photo-height: 50svh;
+  --timeline-year-wide: clamp(4.5rem, 10vw, 10rem);
 
   @include from(md) {
     --font-size-hero: min(30vw, 24svh, 18rem);

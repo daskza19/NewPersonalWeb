@@ -92,7 +92,7 @@ const go = (id: string) => {
   display: none;
   position: fixed;
   top: 50%;
-  right: var(--space-gutter);
+  right: 0;
   z-index: var(--z-nav);
   width: var(--ruler-tick);
   height: calc(var(--intervals) * var(--ruler-step));
@@ -112,16 +112,6 @@ const go = (id: string) => {
     transform: translate(0, -50%);
     pointer-events: auto;
   }
-}
-
-.ruler__scale::before {
-  content: '';
-  position: absolute;
-  inset: calc(var(--space-3) * -1) calc(var(--space-2) * -1);
-  border-radius: var(--radius-pill);
-  background: var(--color-glass-strong);
-  backdrop-filter: blur(var(--blur-sm));
-  -webkit-backdrop-filter: blur(var(--blur-sm));
 }
 
 .ruler__scale,
@@ -164,18 +154,6 @@ const go = (id: string) => {
   background: var(--color-ink);
   transform: translateY(-50%);
   transition: top var(--duration-base) var(--ease-out);
-
-  &::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 0;
-    width: 0.375rem;
-    height: 0.375rem;
-    border-radius: var(--radius-round);
-    background: var(--color-ink);
-    transform: translate(-50%, -50%);
-  }
 }
 
 .ruler__label {
@@ -184,26 +162,16 @@ const go = (id: string) => {
 }
 
 .ruler__button {
-  padding: var(--space-1) var(--space-2);
-  font-size: var(--font-size-2xs);
-  font-weight: var(--font-weight-medium);
+  padding: var(--space-1) 0;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-regular);
   letter-spacing: var(--letter-spacing-wide);
   text-transform: uppercase;
   white-space: nowrap;
-  color: var(--color-muted);
-  border-radius: var(--radius-pill);
-  background: var(--color-glass-strong);
-  backdrop-filter: blur(var(--blur-sm));
-  -webkit-backdrop-filter: blur(var(--blur-sm));
-  transition: color var(--duration-base) var(--ease-out);
-
-  @include hover {
-    color: var(--color-ink);
-  }
+  color: var(--color-ink);
 
   &.is-active {
-    font-weight: var(--font-weight-semibold);
-    color: var(--color-ink);
+    font-weight: var(--font-weight-extrabold);
   }
 }
 </style>

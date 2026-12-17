@@ -63,6 +63,7 @@ onMounted(() => preloadImages(timelineEntries.map((item) => asset(item.photo))))
   margin: 0 auto;
   padding: calc(var(--header-height) + var(--space-3)) var(--space-gutter) var(--space-6);
   overflow: hidden;
+  @include clear-ruler(var(--space-gutter), var(--content-max));
 }
 
 .timeline__body {
@@ -92,5 +93,9 @@ onMounted(() => preloadImages(timelineEntries.map((item) => asset(item.photo))))
   line-height: var(--line-height-none);
   letter-spacing: var(--letter-spacing-tighter);
   font-variant-numeric: tabular-nums;
+
+  @include from(lg) {
+    font-size: var(--timeline-year-wide);
+  }
 }
 </style>

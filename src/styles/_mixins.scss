@@ -19,6 +19,12 @@ $breakpoints: (
   }
 }
 
+@mixin clear-ruler($base, $max: 100%) {
+  @include from(md) {
+    padding-inline-end: max(#{$base}, calc(var(--ruler-reserve) - max(0px, (100% - #{$max}) / 2)));
+  }
+}
+
 @mixin hover {
   @media (hover: hover) and (pointer: fine) {
     &:hover {

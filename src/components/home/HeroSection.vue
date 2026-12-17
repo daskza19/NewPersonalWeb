@@ -58,9 +58,7 @@ const { t } = useI18n()
   padding: calc(var(--hero-portrait-width) * var(--hero-photo-border));
   border-radius: var(--radius-xs);
   background: var(--color-paper);
-  box-shadow:
-    0 1px 2px rgb(18 18 18 / 0.12),
-    var(--shadow-float);
+  box-shadow: var(--shadow-photo);
   transform: rotate(var(--hero-photo-tilt));
   transition: transform var(--hero-photo-duration) var(--hero-photo-ease);
   animation: portrait-in var(--duration-slower) var(--ease-out) backwards;
@@ -74,7 +72,7 @@ const { t } = useI18n()
   display: block;
   width: 100%;
   height: auto;
-  outline: 1px solid rgb(18 18 18 / 0.08);
+  outline: 1px solid var(--photo-edge);
   outline-offset: -1px;
 }
 

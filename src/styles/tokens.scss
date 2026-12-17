@@ -31,7 +31,9 @@
   --pixel-drift-fade: 2000ms;
 
   --hero-portrait-width: var(--font-size-hero);
-  --hero-photo-border: 0.02;
+  --photo-border: 0.02;
+  --photo-edge: rgb(18 18 18 / 0.08);
+  --hero-photo-border: var(--photo-border);
   --hero-photo-tilt: 3deg;
   --hero-photo-hover-scale: 1.02;
   --hero-photo-ease: var(--ease-in-out);
@@ -39,6 +41,9 @@
   --hero-orb-size: 0.75em;
   --hero-orb-blur: 0.075em;
   --hero-orb-duration: 30s;
+  --hero-aberration-offset: 0.025em;
+  --hero-aberration-pink: #176ffe;
+  --hero-aberration-green: #00e676;
   --role-chip-opacity: 85%;
   --role-ink-lightness: 40%;
   --role-ink-chroma: 2.5;
@@ -107,6 +112,7 @@
 
   --shadow-soft: 0 18px 50px -24px rgb(18 18 18 / 0.35);
   --shadow-float: 0 30px 80px -30px rgb(18 18 18 / 0.45);
+  --shadow-photo: 0 1px 2px rgb(18 18 18 / 0.12), var(--shadow-float);
 
   --duration-fast: 100ms;
   --duration-base: 300ms;

@@ -3,6 +3,7 @@ import { computed, onMounted, ref, useTemplateRef, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 import TimelineCard from '@/components/home/TimelineCard.vue'
+import OrbText from '@/components/ui/OrbText.vue'
 import VerticalSwap from '@/components/ui/VerticalSwap.vue'
 import { useScrollProgress } from '@/composables/useScrollProgress'
 import { timelineEntries } from '@/data'
@@ -37,7 +38,7 @@ onMounted(() => preloadImages(timelineEntries.map((item) => asset(item.photo))))
     <div class="timeline__sticky">
       <div class="timeline__body">
         <VerticalSwap class="timeline__year" :swap-key="entry.year" :direction="direction">
-          {{ entry.year }}
+          <OrbText :text="String(entry.year)" />
         </VerticalSwap>
         <VerticalSwap class="timeline__card" :swap-key="activeIndex" :direction="direction">
           <TimelineCard :entry="entry" />
@@ -88,6 +89,8 @@ onMounted(() => preloadImages(timelineEntries.map((item) => asset(item.photo))))
 }
 
 .timeline__year {
+  margin-block: -0.2em;
+  padding-block: 0.2em;
   font-size: var(--font-size-4xl);
   font-weight: var(--font-weight-extrabold);
   line-height: var(--line-height-none);

@@ -12,7 +12,7 @@
           "title": "timeline.items.citm.title",
           "description": "timeline.items.citm.description",
           "type": "studies",
-          "photo": "media/timeline/2019-citm.webp"
+          "photo": "media/timeline/citm-init.webp"
         }
       ]
     },
@@ -23,7 +23,7 @@
           "title": "timeline.items.innovamatIntern.title",
           "description": "timeline.items.innovamatIntern.description",
           "type": "work",
-          "photo": "media/timeline/2021-innovamat.webp"
+          "photo": "media/timeline/innovamat-1.webp"
         }
       ]
     },
@@ -34,13 +34,13 @@
           "title": "timeline.items.innovamatQa.title",
           "description": "timeline.items.innovamatQa.description",
           "type": "work",
-          "photo": "media/timeline/2024-product.webp"
+          "photo": "media/timeline/innovamat-2.webp"
         },
         {
           "title": "timeline.items.soulters.title",
           "description": "timeline.items.soulters.description",
           "type": "personal",
-          "photo": "media/timeline/2022-soulters.webp"
+          "photo": "media/timeline/soulters-book.webp"
         }
       ]
     },
@@ -51,13 +51,13 @@
           "title": "timeline.items.socialpoint.title",
           "description": "timeline.items.socialpoint.description",
           "type": "work",
-          "photo": "media/timeline/2025-liveops.webp"
+          "photo": "media/timeline/socialpoint.webp"
         },
         {
           "title": "timeline.items.betweenWorlds.title",
           "description": "timeline.items.betweenWorlds.description",
           "type": "personal",
-          "photo": "media/timeline/2021-mandalorian.webp"
+          "photo": "media/timeline/bw-vibezz.webp"
         }
       ]
     },
@@ -68,7 +68,7 @@
           "title": "timeline.items.mathewQa.title",
           "description": "timeline.items.mathewQa.description",
           "type": "work",
-          "photo": "media/timeline/2021-innovamat.webp"
+          "photo": "media/timeline/mathew-1.webp"
         }
       ]
     },
@@ -79,7 +79,7 @@
           "title": "timeline.items.mathewProduct.title",
           "description": "timeline.items.mathewProduct.description",
           "type": "work",
-          "photo": "media/timeline/2024-product.webp"
+          "photo": "media/timeline/mathew-2.webp"
         }
       ]
     }

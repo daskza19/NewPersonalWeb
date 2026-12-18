@@ -1,0 +1,32 @@
+@use 'sass:list';
+@use 'sass:math';
+
+$falloff: (
+  0: 1,
+  0.25: 0.84,
+  0.5: 0.5,
+  0.75: 0.16,
+  1: 0,
+);
+
+@function orb($x, $y, $solid, $edge) {
+  $stops: ();
+  @each $t, $alpha in $falloff {
+    $at: calc(#{$solid} + (#{$edge} - #{$solid}) * #{$t});
+    $stops: list.append($stops, rgb(0 0 0 / #{$alpha}) $at, $separator: comma);
+  }
+  @return radial-gradient(circle #{$edge} at #{$x} #{$y}, $stops);
+}
+
+@mixin orbit($name, $x, $y, $path, $offset: 0) {
+  $count: list.length($path);
+  @keyframes #{$name} {
+    @for $step from 0 through $count {
+      $point: list.nth($path, ($step + $offset) % $count + 1);
+      #{math.percentage(math.div($step, $count))} {
+        #{$x}: list.nth($point, 1);
+        #{$y}: list.nth($point, 2);
+      }
+    }
+  }
+}
